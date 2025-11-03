@@ -1,0 +1,13 @@
+name: oocyte_splicing_browser
+title: oocyte_splicing_browser
+username: andresgordoortiz
+account: andresgordoortiz
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 15947150
+bundleId: 11124499
+url: https://andresgordoortiz.shinyapps.io/oocyte_splicing_browser/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
+ignoredFiles: .Rprofile.save|deploy_app.R|deploy_docker.sh|deploy_with_r44.sh|DESCRIPTION|EVENT_INFO-mm10.tab|optimize_data.R|README.md|restart_container_with_volume.sh

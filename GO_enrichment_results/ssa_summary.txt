@@ -1,0 +1,6 @@
+Dataset: ssa 
+Input genes (unique): 756 
+Mapped Entrez (count): 709 
+GO BP terms: 84 
+GO MF terms: 39 
+GO CC terms: 38 

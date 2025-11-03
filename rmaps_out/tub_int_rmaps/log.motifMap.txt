@@ -1,0 +1,1947 @@
+2025-10-08 04:17:09,460 Start the program with [../../motifMapRI_MP.py -g mm10 -o ./RI -r NA -mi NA -u ./RI/up.txt -d ./RI/dn.txt -b ./RI/bk.txt --intron 250 --exon 50 --window 50 --step 1 --label MotifMap -p /var/rmaps/pygr_data/ -m mo.txt -k ../../data/knownMotifs.human.mouse.txt ]
+
+2025-10-08 04:17:09,460 motifTools version: 2.0.1
+2025-10-08 04:17:09,460 ================================
+2025-10-08 04:17:09,460 GETTING PYGR OBJECT
+2025-10-08 04:17:09,461 DONE GETTING PYGR OBJECT
+2025-10-08 04:17:09,461 ================================
+2025-10-08 04:17:09,461 ================================
+2025-10-08 04:17:09,461 MAKING INPUT FILES FROM rMATS FILE
+2025-10-08 04:17:09,461 Making input files from rMATS output
+2025-10-08 04:17:09,465 Copying up file is done. Status: 0
+2025-10-08 04:17:09,466 
+2025-10-08 04:17:09,469 Copying dn file is done. Status: 0
+2025-10-08 04:17:09,470 
+2025-10-08 04:17:09,477 Copying bg file is done. Status: 0
+2025-10-08 04:17:09,477 
+2025-10-08 04:17:09,487 DONE MAKING INPUT FILES FROM rMATS FILE
+2025-10-08 04:17:09,487 ================================
+2025-10-08 04:17:09,487 ================================
+2025-10-08 04:17:09,487 MAKING FASTA FILES
+2025-10-08 04:17:09,487 Making fasta files for: up
+2025-10-08 04:17:09,535 Done making fasta files for: up
+2025-10-08 04:17:09,535 Making fasta files for: dn
+2025-10-08 04:17:09,609 Done making fasta files for: dn
+2025-10-08 04:17:09,609 Making fasta files for: bg
+2025-10-08 04:17:55,336 Done making fasta files for: bg
+2025-10-08 04:17:55,376 Number of events for upregulated, downregulated, and background: 80, 105, 60402
+2025-10-08 04:17:55,377 DONE MAKING FASTA FILES
+2025-10-08 04:17:55,377 ================================
+2025-10-08 04:17:55,377 ================================
+2025-10-08 04:17:55,377 MAKING INDIVIDUAL MAPS
+2025-10-08 04:17:55,397 Initializing motif counts
+2025-10-08 04:17:55,397 The number of motifs: 1
+2025-10-08 04:17:55,398 Initializing motif counts
+2025-10-08 04:17:55,398 The number of motifs: 1
+2025-10-08 04:17:55,399 Initializing motif counts
+2025-10-08 04:17:55,399 The number of motifs: 1
+2025-10-08 04:17:55,400 Initializing motif counts
+2025-10-08 04:17:55,400 The number of motifs: 1
+2025-10-08 04:17:55,401 Initializing motif counts
+2025-10-08 04:17:55,401 The number of motifs: 1
+2025-10-08 04:17:55,401 Initializing motif counts
+2025-10-08 04:17:55,402 The number of motifs: 1
+2025-10-08 04:17:55,402 Initializing motif counts
+2025-10-08 04:17:55,403 The number of motifs: 1
+2025-10-08 04:17:55,404 Initializing motif counts
+2025-10-08 04:17:55,404 The number of motifs: 1
+2025-10-08 04:17:55,404 Initializing motif counts
+2025-10-08 04:17:55,405 The number of motifs: 1
+2025-10-08 04:17:55,406 Initializing motif counts
+2025-10-08 04:17:55,406 The number of motifs: 1
+2025-10-08 04:17:55,415 Initializing motif counts
+2025-10-08 04:17:55,416 The number of motifs: 1
+2025-10-08 04:17:55,427 Initializing motif counts
+2025-10-08 04:17:55,427 The number of motifs: 1
+2025-10-08 04:17:55,449 Initializing motif counts
+2025-10-08 04:17:55,449 The number of motifs: 1
+2025-10-08 04:17:55,468 Initializing motif counts
+2025-10-08 04:17:55,468 The number of motifs: 1
+2025-10-08 04:17:55,487 Initializing motif counts
+2025-10-08 04:17:55,487 The number of motifs: 1
+2025-10-08 04:17:55,508 Initializing motif counts
+2025-10-08 04:17:55,509 The number of motifs: 1
+2025-10-08 04:17:55,527 Initializing motif counts
+2025-10-08 04:17:55,528 The number of motifs: 1
+2025-10-08 04:17:55,547 Initializing motif counts
+2025-10-08 04:17:55,547 The number of motifs: 1
+2025-10-08 04:17:55,563 Initializing motif counts
+2025-10-08 04:17:55,564 The number of motifs: 1
+2025-10-08 04:17:55,568 Initializing motif counts
+2025-10-08 04:17:55,569 The number of motifs: 1
+2025-10-08 04:17:55,586 Initializing motif counts
+2025-10-08 04:17:55,587 The number of motifs: 1
+2025-10-08 04:17:55,587 Initializing motif counts
+2025-10-08 04:17:55,587 The number of motifs: 1
+2025-10-08 04:17:55,607 Initializing motif counts
+2025-10-08 04:17:55,607 The number of motifs: 1
+2025-10-08 04:17:55,608 Initializing motif counts
+2025-10-08 04:17:55,608 The number of motifs: 1
+2025-10-08 04:17:55,624 Initializing motif counts
+2025-10-08 04:17:55,624 The number of motifs: 1
+2025-10-08 04:17:55,627 Initializing motif counts
+2025-10-08 04:17:55,627 The number of motifs: 1
+2025-10-08 04:17:55,644 Initializing motif counts
+2025-10-08 04:17:55,645 The number of motifs: 1
+2025-10-08 04:17:55,647 Initializing motif counts
+2025-10-08 04:17:55,647 The number of motifs: 1
+2025-10-08 04:17:55,670 Initializing motif counts
+2025-10-08 04:17:55,670 The number of motifs: 1
+2025-10-08 04:17:55,671 Initializing motif counts
+2025-10-08 04:17:55,671 The number of motifs: 1
+2025-10-08 04:17:55,687 Initializing motif counts
+2025-10-08 04:17:55,687 The number of motifs: 1
+2025-10-08 04:17:55,708 Initializing motif counts
+2025-10-08 04:17:55,708 Initializing motif counts
+2025-10-08 04:17:55,709 The number of motifs: 1
+2025-10-08 04:17:55,709 The number of motifs: 1
+2025-10-08 04:17:55,729 Initializing motif counts
+2025-10-08 04:17:55,729 The number of motifs: 1
+2025-10-08 04:17:55,742 Initializing motif counts
+2025-10-08 04:17:55,742 The number of motifs: 1
+2025-10-08 04:17:55,768 Initializing motif counts
+2025-10-08 04:17:55,768 The number of motifs: 1
+2025-10-08 04:17:55,789 Initializing motif counts
+2025-10-08 04:17:55,789 The number of motifs: 1
+2025-10-08 04:17:55,803 Initializing motif counts
+2025-10-08 04:17:55,803 The number of motifs: 1
+2025-10-08 04:17:55,823 Initializing motif counts
+2025-10-08 04:17:55,823 The number of motifs: 1
+2025-10-08 04:17:55,849 Initializing motif counts
+2025-10-08 04:17:55,849 The number of motifs: 1
+2025-10-08 04:17:55,867 Initializing motif counts
+2025-10-08 04:17:55,867 The number of motifs: 1
+2025-10-08 04:17:55,883 Initializing motif counts
+2025-10-08 04:17:55,883 The number of motifs: 1
+2025-10-08 04:17:55,892 Initializing motif counts
+2025-10-08 04:17:55,892 The number of motifs: 1
+2025-10-08 04:17:55,909 Initializing motif counts
+2025-10-08 04:17:55,909 The number of motifs: 1
+2025-10-08 04:17:55,916 Initializing motif counts
+2025-10-08 04:17:55,916 The number of motifs: 1
+2025-10-08 04:17:55,939 Initializing motif counts
+2025-10-08 04:17:55,939 The number of motifs: 1
+2025-10-08 04:17:55,963 Initializing motif counts
+2025-10-08 04:17:55,963 The number of motifs: 1
+2025-10-08 04:17:55,979 Initializing motif counts
+2025-10-08 04:17:55,979 The number of motifs: 1
+2025-10-08 04:17:55,998 Initializing motif counts
+2025-10-08 04:17:55,998 The number of motifs: 1
+2025-10-08 04:17:56,025 Initializing motif counts
+2025-10-08 04:17:56,025 The number of motifs: 1
+2025-10-08 04:17:56,053 Initializing motif counts
+2025-10-08 04:17:56,053 The number of motifs: 1
+2025-10-08 04:17:56,078 Initializing motif counts
+2025-10-08 04:17:56,078 The number of motifs: 1
+2025-10-08 04:17:56,105 Initializing motif counts
+2025-10-08 04:17:56,105 The number of motifs: 1
+2025-10-08 04:17:56,118 Initializing motif counts
+2025-10-08 04:17:56,118 The number of motifs: 1
+2025-10-08 04:17:56,132 Initializing motif counts
+2025-10-08 04:17:56,132 The number of motifs: 1
+2025-10-08 04:17:56,154 Initializing motif counts
+2025-10-08 04:17:56,154 The number of motifs: 1
+2025-10-08 04:17:56,169 Initializing motif counts
+2025-10-08 04:17:56,170 The number of motifs: 1
+2025-10-08 04:17:56,184 Initializing motif counts
+2025-10-08 04:17:56,184 The number of motifs: 1
+2025-10-08 04:17:56,210 Initializing motif counts
+2025-10-08 04:17:56,210 The number of motifs: 1
+2025-10-08 04:17:56,232 Initializing motif counts
+2025-10-08 04:17:56,232 The number of motifs: 1
+2025-10-08 04:17:56,254 Initializing motif counts
+2025-10-08 04:17:56,254 The number of motifs: 1
+2025-10-08 04:17:56,271 Initializing motif counts
+2025-10-08 04:17:56,271 The number of motifs: 1
+2025-10-08 04:17:56,290 Initializing motif counts
+2025-10-08 04:17:56,290 The number of motifs: 1
+2025-10-08 04:17:56,308 Initializing motif counts
+2025-10-08 04:17:56,308 The number of motifs: 1
+2025-10-08 04:17:56,323 Initializing motif counts
+2025-10-08 04:17:56,323 The number of motifs: 1
+2025-10-08 04:17:56,338 Initializing motif counts
+2025-10-08 04:17:56,338 The number of motifs: 1
+2025-10-08 04:17:56,363 Initializing motif counts
+2025-10-08 04:17:56,363 The number of motifs: 1
+2025-10-08 04:17:56,385 Initializing motif counts
+2025-10-08 04:17:56,385 The number of motifs: 1
+2025-10-08 04:17:56,410 Initializing motif counts
+2025-10-08 04:17:56,410 The number of motifs: 1
+2025-10-08 04:17:56,422 Initializing motif counts
+2025-10-08 04:17:56,422 The number of motifs: 1
+2025-10-08 04:17:56,444 Initializing motif counts
+2025-10-08 04:17:56,444 The number of motifs: 1
+2025-10-08 04:17:56,458 Initializing motif counts
+2025-10-08 04:17:56,458 The number of motifs: 1
+2025-10-08 04:17:56,478 Initializing motif counts
+2025-10-08 04:17:56,478 The number of motifs: 1
+2025-10-08 04:17:56,489 Initializing motif counts
+2025-10-08 04:17:56,490 The number of motifs: 1
+2025-10-08 04:17:56,542 Initializing motif counts
+2025-10-08 04:17:56,542 The number of motifs: 1
+2025-10-08 04:17:56,558 Initializing motif counts
+2025-10-08 04:17:56,558 The number of motifs: 1
+2025-10-08 04:17:56,578 Initializing motif counts
+2025-10-08 04:17:56,578 The number of motifs: 1
+2025-10-08 04:17:56,594 Initializing motif counts
+2025-10-08 04:17:56,594 The number of motifs: 1
+2025-10-08 04:17:56,626 Initializing motif counts
+2025-10-08 04:17:56,626 The number of motifs: 1
+2025-10-08 04:17:56,654 Initializing motif counts
+2025-10-08 04:17:56,654 The number of motifs: 1
+2025-10-08 04:17:56,674 Initializing motif counts
+2025-10-08 04:17:56,674 The number of motifs: 1
+2025-10-08 04:17:56,689 Initializing motif counts
+2025-10-08 04:17:56,689 The number of motifs: 1
+2025-10-08 04:17:56,708 Initializing motif counts
+2025-10-08 04:17:56,708 The number of motifs: 1
+2025-10-08 04:17:56,722 Initializing motif counts
+2025-10-08 04:17:56,722 The number of motifs: 1
+2025-10-08 04:17:56,746 Initializing motif counts
+2025-10-08 04:17:56,746 The number of motifs: 1
+2025-10-08 04:17:56,758 Initializing motif counts
+2025-10-08 04:17:56,759 The number of motifs: 1
+2025-10-08 04:17:56,774 Initializing motif counts
+2025-10-08 04:17:56,774 The number of motifs: 1
+2025-10-08 04:17:56,803 Initializing motif counts
+2025-10-08 04:17:56,803 The number of motifs: 1
+2025-10-08 04:17:56,826 Initializing motif counts
+2025-10-08 04:17:56,826 The number of motifs: 1
+2025-10-08 04:17:56,838 Initializing motif counts
+2025-10-08 04:17:56,838 The number of motifs: 1
+2025-10-08 04:17:56,867 Initializing motif counts
+2025-10-08 04:17:56,867 The number of motifs: 1
+2025-10-08 04:17:56,894 Initializing motif counts
+2025-10-08 04:17:56,894 The number of motifs: 1
+2025-10-08 04:17:56,911 Initializing motif counts
+2025-10-08 04:17:56,911 The number of motifs: 1
+2025-10-08 04:17:56,933 Initializing motif counts
+2025-10-08 04:17:56,933 The number of motifs: 1
+2025-10-08 04:17:56,954 Initializing motif counts
+2025-10-08 04:17:56,954 The number of motifs: 1
+2025-10-08 04:17:56,982 Initializing motif counts
+2025-10-08 04:17:56,982 The number of motifs: 1
+2025-10-08 04:17:57,018 Initializing motif counts
+2025-10-08 04:17:57,018 The number of motifs: 1
+2025-10-08 04:17:57,038 Initializing motif counts
+2025-10-08 04:17:57,038 The number of motifs: 1
+2025-10-08 04:17:57,062 Initializing motif counts
+2025-10-08 04:17:57,062 The number of motifs: 1
+2025-10-08 04:17:57,074 Initializing motif counts
+2025-10-08 04:17:57,074 The number of motifs: 1
+2025-10-08 04:17:57,110 Initializing motif counts
+2025-10-08 04:17:57,110 The number of motifs: 1
+2025-10-08 04:17:57,118 Initializing motif counts
+2025-10-08 04:17:57,118 The number of motifs: 1
+2025-10-08 04:17:57,146 Initializing motif counts
+2025-10-08 04:17:57,146 The number of motifs: 1
+2025-10-08 04:17:57,174 Initializing motif counts
+2025-10-08 04:17:57,174 The number of motifs: 1
+2025-10-08 04:17:57,198 Initializing motif counts
+2025-10-08 04:17:57,198 The number of motifs: 1
+2025-10-08 04:17:57,226 Initializing motif counts
+2025-10-08 04:17:57,226 The number of motifs: 1
+2025-10-08 04:17:57,242 Initializing motif counts
+2025-10-08 04:17:57,242 The number of motifs: 1
+2025-10-08 04:17:57,278 Initializing motif counts
+2025-10-08 04:17:57,278 The number of motifs: 1
+2025-10-08 04:17:57,302 Initializing motif counts
+2025-10-08 04:17:57,302 The number of motifs: 1
+2025-10-08 04:17:57,318 Initializing motif counts
+2025-10-08 04:17:57,318 The number of motifs: 1
+2025-10-08 04:17:57,346 Initializing motif counts
+2025-10-08 04:17:57,346 The number of motifs: 1
+2025-10-08 04:17:57,370 Initializing motif counts
+2025-10-08 04:17:57,370 The number of motifs: 1
+2025-10-08 04:17:57,394 Initializing motif counts
+2025-10-08 04:17:57,394 The number of motifs: 1
+2025-10-08 04:17:57,418 Initializing motif counts
+2025-10-08 04:17:57,418 The number of motifs: 1
+2025-10-08 04:18:54,374 Max average height is: 0.012500
+2025-10-08 04:18:54,377 Max negPval is: 1.628079
+2025-10-08 04:18:54,388 Max average height is: 0.050000
+2025-10-08 04:18:54,429 Max negPval is: 3.466329
+2025-10-08 04:18:54,464 Done drawing motif map. Please find RBM4-GCGCG[GC]G.pdf file in the output/maps folder.
+2025-10-08 04:18:54,476 Done drawing motif map. Please find RBM4-GCGCG[GC][GC].pdf file in the output/maps folder.
+2025-10-08 04:18:54,713 Max average height is: 0.075000
+2025-10-08 04:18:54,714 Max negPval is: 4.098894
+2025-10-08 04:18:54,761 Done drawing motif map. Please find FUS-CGCGC.pdf file in the output/maps folder.
+2025-10-08 04:18:55,167 Max average height is: 0.025000
+2025-10-08 04:18:55,167 Max negPval is: 0.764656
+2025-10-08 04:18:55,228 Done drawing motif map. Please find MBNL1-GCTTGC.pdf file in the output/maps folder.
+2025-10-08 04:18:56,432 Max average height is: 0.012500
+2025-10-08 04:18:56,432 Max negPval is: 0.853321
+2025-10-08 04:18:56,475 Done drawing motif map. Please find MSI1-TAGT[AT][AG]G.pdf file in the output/maps folder.
+2025-10-08 04:18:57,217 Max average height is: 0.028571
+2025-10-08 04:18:57,217 Max negPval is: 1.562087
+2025-10-08 04:18:57,271 Done drawing motif map. Please find RBM45-GACGA[AC][ACG].pdf file in the output/maps folder.
+2025-10-08 04:18:57,441 Max average height is: 0.009524
+2025-10-08 04:18:57,469 Max negPval is: 0.492674
+2025-10-08 04:18:57,537 Done drawing motif map. Please find SRSF7-ACGACG.pdf file in the output/maps folder.
+2025-10-08 04:18:57,691 Max average height is: 0.002963
+2025-10-08 04:18:57,691 Max negPval is: 0.000000
+2025-10-08 04:18:57,669 Max average height is: 0.019048
+2025-10-08 04:18:57,697 Max negPval is: 1.015242
+2025-10-08 04:18:57,747 Done drawing motif map. Please find QKI-ACTAAC[ACG].pdf file in the output/maps folder.
+2025-10-08 04:18:57,772 Done drawing motif map. Please find ANKHD1-AGACG[AT][AT].pdf file in the output/maps folder.
+2025-10-08 04:18:57,926 Max average height is: 0.104762
+2025-10-08 04:18:57,926 Max negPval is: 3.087918
+2025-10-08 04:18:57,991 Done drawing motif map. Please find SRSF1-GGAGGA.pdf file in the output/maps folder.
+2025-10-08 04:18:58,724 Max average height is: 0.025000
+2025-10-08 04:18:58,724 Max negPval is: 1.973638
+2025-10-08 04:18:58,747 Max average height is: 0.019048
+2025-10-08 04:18:58,747 Max negPval is: 0.584662
+2025-10-08 04:18:58,781 Max average height is: 0.025000
+2025-10-08 04:18:58,782 Max negPval is: 0.849323
+2025-10-08 04:18:58,821 Done drawing motif map. Please find HNRNPH2-GGGAGGG.pdf file in the output/maps folder.
+2025-10-08 04:18:58,829 Done drawing motif map. Please find PABPC4-AAAAAA[AG].pdf file in the output/maps folder.
+2025-10-08 04:18:58,847 Done drawing motif map. Please find Tra2-beta-GAAAGAA.pdf file in the output/maps folder.
+2025-10-08 04:18:58,906 Max average height is: 0.038095
+2025-10-08 04:18:58,906 Max negPval is: 1.455056
+2025-10-08 04:18:58,993 Done drawing motif map. Please find HNRNPK-CCA[AT][AC]CC.pdf file in the output/maps folder.
+2025-10-08 04:18:59,696 Max average height is: 0.057143
+2025-10-08 04:18:59,743 Max negPval is: 1.575874
+2025-10-08 04:18:59,853 Done drawing motif map. Please find CNOT4-GACAGA.pdf file in the output/maps folder.
+2025-10-08 04:18:59,968 Max average height is: 0.012500
+2025-10-08 04:18:59,969 Max negPval is: 0.918734
+2025-10-08 04:19:00,039 Max average height is: 0.050000
+2025-10-08 04:19:00,040 Max negPval is: 3.805185
+2025-10-08 04:19:00,059 Done drawing motif map. Please find RBM42-AACTA[AC]G.pdf file in the output/maps folder.
+2025-10-08 04:19:00,127 Done drawing motif map. Please find U2AF2-TTTTT[CT]C.pdf file in the output/maps folder.
+2025-10-08 04:19:02,318 Max average height is: 0.038095
+2025-10-08 04:19:02,318 Max negPval is: 1.738206
+2025-10-08 04:19:02,409 Done drawing motif map. Please find YBX1-AACATC[AGT].pdf file in the output/maps folder.
+2025-10-08 04:19:02,495 Max average height is: 0.038095
+2025-10-08 04:19:02,496 Max negPval is: 1.277451
+2025-10-08 04:19:02,530 Max average height is: 0.050000
+2025-10-08 04:19:02,531 Max negPval is: 1.186822
+2025-10-08 04:19:02,592 Done drawing motif map. Please find YBX1-AACATC.pdf file in the output/maps folder.
+2025-10-08 04:19:02,625 Done drawing motif map. Please find G3BP2-AGGAT[AGT][AG].pdf file in the output/maps folder.
+2025-10-08 04:19:02,942 Max average height is: 0.075000
+2025-10-08 04:19:02,943 Max negPval is: 5.589307
+2025-10-08 04:19:03,037 Done drawing motif map. Please find RALY-TTTTTT[CGT].pdf file in the output/maps folder.
+2025-10-08 04:19:03,481 Max average height is: 0.050000
+2025-10-08 04:19:03,482 Max negPval is: 0.858457
+2025-10-08 04:19:03,567 Done drawing motif map. Please find PABPC5-AGAAA[AGT]T.pdf file in the output/maps folder.
+2025-10-08 04:19:03,844 Max average height is: 0.087500
+2025-10-08 04:19:03,844 Max negPval is: 2.338617
+2025-10-08 04:19:03,949 Done drawing motif map. Please find TARDBP-GAATG[AGT].pdf file in the output/maps folder.
+2025-10-08 04:19:04,050 Max average height is: 0.076190
+2025-10-08 04:19:04,051 Max negPval is: 3.150664
+2025-10-08 04:19:04,163 Done drawing motif map. Please find YBX2-AACA[AT]C[AGT].pdf file in the output/maps folder.
+2025-10-08 04:19:04,686 Max average height is: 0.114286
+2025-10-08 04:19:04,686 Max negPval is: 3.391743
+2025-10-08 04:19:04,790 Done drawing motif map. Please find SRSF1-GGA[GC]G[AG][ACG].pdf file in the output/maps folder.
+2025-10-08 04:19:04,836 Max average height is: 0.075000
+2025-10-08 04:19:04,836 Max negPval is: 6.074976
+2025-10-08 04:19:04,961 Done drawing motif map. Please find HuR-TTTTTT[GT].pdf file in the output/maps folder.
+2025-10-08 04:19:05,091 Max average height is: 0.175000
+2025-10-08 04:19:05,091 Max negPval is: 2.933780
+2025-10-08 04:19:05,181 Done drawing motif map. Please find SRSF2-GGAG[AT][AGT].pdf file in the output/maps folder.
+2025-10-08 04:19:05,273 Max average height is: 0.037500
+2025-10-08 04:19:05,321 Max negPval is: 1.465156
+2025-10-08 04:19:05,325 Max average height is: 0.038095
+2025-10-08 04:19:05,373 Max negPval is: 1.470901
+2025-10-08 04:19:05,669 Done drawing motif map. Please find DAZAP1-TAG[GT][AT][AT][AG].pdf file in the output/maps folder.
+2025-10-08 04:19:05,675 Done drawing motif map. Please find BRUNOL5-TGTGT[GT][GT].pdf file in the output/maps folder.
+2025-10-08 04:19:06,885 Max average height is: 0.125000
+2025-10-08 04:19:06,930 Max negPval is: 2.824922
+2025-10-08 04:19:07,009 Done drawing motif map. Please find SRSF10-AGAGA[ACG][AC].pdf file in the output/maps folder.
+2025-10-08 04:19:07,209 Max average height is: 0.050000
+2025-10-08 04:19:07,210 Max negPval is: 1.420591
+2025-10-08 04:19:07,289 Done drawing motif map. Please find SRp20-CTC[GT]TC[CT].pdf file in the output/maps folder.
+2025-10-08 04:19:07,361 Max average height is: 0.087500
+2025-10-08 04:19:07,362 Max negPval is: 5.454403
+2025-10-08 04:19:07,428 Max average height is: 0.050000
+2025-10-08 04:19:07,428 Max negPval is: 1.625482
+2025-10-08 04:19:07,465 Done drawing motif map. Please find TIA1-TTTTT[CGT][GT].pdf file in the output/maps folder.
+2025-10-08 04:19:07,522 Done drawing motif map. Please find HNRNPL-ACAC[AG]A[ACG].pdf file in the output/maps folder.
+2025-10-08 04:19:07,546 Max average height is: 0.100000
+2025-10-08 04:19:07,546 Max negPval is: 2.030457
+2025-10-08 04:19:07,607 Done drawing motif map. Please find SRSF10-AGAGA[AG][AG].pdf file in the output/maps folder.
+2025-10-08 04:19:07,646 Max average height is: 0.037500
+2025-10-08 04:19:07,647 Max negPval is: 1.552707
+2025-10-08 04:19:07,711 Done drawing motif map. Please find KHDRBS1-ATAAAA[ACG].pdf file in the output/maps folder.
+2025-10-08 04:19:08,229 Max average height is: 0.100000
+2025-10-08 04:19:08,230 Max negPval is: 7.023240
+2025-10-08 04:19:08,310 Done drawing motif map. Please find CPEB4-TTTTTT.pdf file in the output/maps folder.
+2025-10-08 04:19:08,411 Max average height is: 0.066667
+2025-10-08 04:19:08,411 Max negPval is: 1.577937
+2025-10-08 04:19:08,497 Done drawing motif map. Please find RBM47-GATGA[AT].pdf file in the output/maps folder.
+2025-10-08 04:19:08,602 Max average height is: 0.125000
+2025-10-08 04:19:08,602 Max negPval is: 2.184899
+2025-10-08 04:19:08,666 Done drawing motif map. Please find SRSF10-AGAGA[ACG][ACG].pdf file in the output/maps folder.
+2025-10-08 04:19:10,079 Max average height is: 0.112500
+2025-10-08 04:19:10,079 Max negPval is: 2.815482
+2025-10-08 04:19:10,155 Done drawing motif map. Please find PCBP2-CC[CT][CT]CC[ACT].pdf file in the output/maps folder.
+2025-10-08 04:19:10,839 Max average height is: 0.019048
+2025-10-08 04:19:10,839 Max negPval is: 1.281560
+2025-10-08 04:19:10,928 Done drawing motif map. Please find HuR-TT[AT]GTTT.pdf file in the output/maps folder.
+2025-10-08 04:19:11,014 Max average height is: 0.062500
+2025-10-08 04:19:11,014 Max negPval is: 1.307578
+2025-10-08 04:19:11,091 Done drawing motif map. Please find ESRP1-TGGTGG.pdf file in the output/maps folder.
+2025-10-08 04:19:11,115 Max average height is: 0.062500
+2025-10-08 04:19:11,115 Max negPval is: 0.722140
+2025-10-08 04:19:11,197 Done drawing motif map. Please find KHDRBS3-ATAAA[ACG].pdf file in the output/maps folder.
+2025-10-08 04:19:11,369 Max average height is: 0.025000
+2025-10-08 04:19:11,370 Max negPval is: 1.230702
+2025-10-08 04:19:11,445 Done drawing motif map. Please find MSI1-TAG[GT][AT][AG]G.pdf file in the output/maps folder.
+2025-10-08 04:19:12,430 Max average height is: 0.087500
+2025-10-08 04:19:12,430 Max negPval is: 5.032066
+2025-10-08 04:19:12,485 Max average height is: 0.100000
+2025-10-08 04:19:12,486 Max negPval is: 3.354787
+2025-10-08 04:19:12,521 Done drawing motif map. Please find HuR-TT[AGT]TTTT.pdf file in the output/maps folder.
+2025-10-08 04:19:12,550 Done drawing motif map. Please find SAMD4A-GC[GT]GG[ACT][AC].pdf file in the output/maps folder.
+2025-10-08 04:19:12,909 Max average height is: 0.095238
+2025-10-08 04:19:12,910 Max negPval is: 2.382665
+2025-10-08 04:19:12,993 Done drawing motif map. Please find SRSF1-GG[AG]GGA[ACG].pdf file in the output/maps folder.
+2025-10-08 04:19:12,994 Max average height is: 0.104762
+2025-10-08 04:19:12,995 Max negPval is: 2.448657
+2025-10-08 04:19:13,078 Done drawing motif map. Please find RBM5-GA[AG]GG[AT][AG].pdf file in the output/maps folder.
+2025-10-08 04:19:13,124 Max average height is: 0.038095
+2025-10-08 04:19:13,124 Max negPval is: 2.384423
+2025-10-08 04:19:13,231 Done drawing motif map. Please find HuR-TTT[AG][GT]TT.pdf file in the output/maps folder.
+2025-10-08 04:19:13,349 Max average height is: 0.057143
+2025-10-08 04:19:13,395 Max negPval is: 1.304946
+2025-10-08 04:19:13,517 Done drawing motif map. Please find BRUNOL6-TGTG[AGT][GT]G.pdf file in the output/maps folder.
+2025-10-08 04:19:13,598 Max average height is: 0.087500
+2025-10-08 04:19:13,598 Max negPval is: 5.011909
+2025-10-08 04:19:13,678 Done drawing motif map. Please find ZC3H14-TTT[AGT]TTT.pdf file in the output/maps folder.
+2025-10-08 04:19:13,921 Max average height is: 0.057143
+2025-10-08 04:19:13,922 Max negPval is: 1.379691
+2025-10-08 04:19:14,009 Done drawing motif map. Please find ESRP2-TGGG[AG]A[AGT].pdf file in the output/maps folder.
+2025-10-08 04:19:14,637 Max average height is: 0.037500
+2025-10-08 04:19:14,681 Max negPval is: 2.035140
+2025-10-08 04:19:14,738 Done drawing motif map. Please find PCBP3-TTT[CT]CC.pdf file in the output/maps folder.
+2025-10-08 04:19:14,833 Max average height is: 0.025000
+2025-10-08 04:19:14,873 Max negPval is: 1.747714
+2025-10-08 04:19:14,957 Done drawing motif map. Please find RBM28-G[AT]GTAG[AGT].pdf file in the output/maps folder.
+2025-10-08 04:19:16,039 Max average height is: 0.050000
+2025-10-08 04:19:16,039 Max negPval is: 3.309352
+2025-10-08 04:19:16,108 Done drawing motif map. Please find CPEB2-C[ACT]TTTTT.pdf file in the output/maps folder.
+2025-10-08 04:19:16,351 Max average height is: 0.057143
+2025-10-08 04:19:16,352 Max negPval is: 1.383404
+2025-10-08 04:19:16,431 Done drawing motif map. Please find PCBP1-CC[AT][AT][ACT]CC.pdf file in the output/maps folder.
+2025-10-08 04:19:16,683 Max average height is: 0.037500
+2025-10-08 04:19:16,683 Max negPval is: 0.607195
+2025-10-08 04:19:16,761 Done drawing motif map. Please find KHDRBS1-TAAAA[ACG][ACG].pdf file in the output/maps folder.
+2025-10-08 04:19:19,107 Max average height is: 0.038095
+2025-10-08 04:19:19,107 Max negPval is: 2.218183
+2025-10-08 04:19:19,188 Max average height is: 0.062500
+2025-10-08 04:19:19,189 Max negPval is: 0.830259
+2025-10-08 04:19:19,193 Done drawing motif map. Please find HuR-TT[GT][AG]TTT.pdf file in the output/maps folder.
+2025-10-08 04:19:19,281 Done drawing motif map. Please find FXR1-A[CT]GAC[AG].pdf file in the output/maps folder.
+2025-10-08 04:19:20,473 Max average height is: 0.019048
+2025-10-08 04:19:20,514 Max negPval is: 0.760150
+2025-10-08 04:19:20,593 Done drawing motif map. Please find ZCRB1-G[AG][ACT]TTAA.pdf file in the output/maps folder.
+2025-10-08 04:19:20,746 Max average height is: 0.087500
+2025-10-08 04:19:20,746 Max negPval is: 1.047025
+2025-10-08 04:19:20,822 Done drawing motif map. Please find PTB-CTCT[CT][CT].pdf file in the output/maps folder.
+2025-10-08 04:19:22,116 Max average height is: 0.057143
+2025-10-08 04:19:22,116 Max negPval is: 1.590019
+2025-10-08 04:19:22,193 Done drawing motif map. Please find SART3-A[AG]AAAA[AC].pdf file in the output/maps folder.
+2025-10-08 04:19:23,093 Max average height is: 0.200000
+2025-10-08 04:19:23,094 Max negPval is: 2.793957
+2025-10-08 04:19:23,166 Done drawing motif map. Please find SRSF1-AGGA[GC][AC].pdf file in the output/maps folder.
+2025-10-08 04:19:26,458 Max average height is: 0.142857
+2025-10-08 04:19:26,458 Max negPval is: 2.114763
+2025-10-08 04:19:26,526 Done drawing motif map. Please find SRSF1-G[AG]AGGA.pdf file in the output/maps folder.
+2025-10-08 04:19:29,732 Max average height is: 0.075000
+2025-10-08 04:19:29,733 Max negPval is: 3.423636
+2025-10-08 04:19:29,819 Done drawing motif map. Please find PCBP1-C[CT]TTCC.pdf file in the output/maps folder.
+2025-10-08 04:19:30,194 Max average height is: 0.057143
+2025-10-08 04:19:30,195 Max negPval is: 1.590019
+2025-10-08 04:19:30,282 Done drawing motif map. Please find PABPC1-A[AG]AAAA[AC].pdf file in the output/maps folder.
+2025-10-08 04:19:32,086 Max average height is: 0.066667
+2025-10-08 04:19:32,087 Max negPval is: 1.740222
+2025-10-08 04:19:32,161 Done drawing motif map. Please find HNRNPL-A[AC]A[CT]A[AC]A.pdf file in the output/maps folder.
+2025-10-08 04:19:34,644 Max average height is: 0.114286
+2025-10-08 04:19:34,644 Max negPval is: 0.850656
+2025-10-08 04:19:34,711 Done drawing motif map. Please find PABPN1-A[AG]AAGA.pdf file in the output/maps folder.
+2025-10-08 04:19:35,228 Max average height is: 0.085714
+2025-10-08 04:19:35,228 Max negPval is: 1.525456
+2025-10-08 04:19:36,708 Done drawing motif map. Please find IGF2BP3-A[AC]A[ACT][AT]CA.pdf file in the output/maps folder.
+2025-10-08 04:19:41,323 Max average height is: 0.200000
+2025-10-08 04:19:41,323 Max negPval is: 1.348755
+2025-10-08 04:19:41,391 Done drawing motif map. Please find SRSF9-A[GT]GA[ACG][AC][AG].pdf file in the output/maps folder.
+2025-10-08 04:19:48,651 Max average height is: 0.212500
+2025-10-08 04:19:48,651 Max negPval is: 1.654153
+2025-10-08 04:19:48,721 Done drawing motif map. Please find SRSF10-A[AG]AG[AG][AG][AG].pdf file in the output/maps folder.
+2025-10-08 04:20:13,090 Max average height is: 0.037500
+2025-10-08 04:20:13,091 Max negPval is: 1.289972
+2025-10-08 04:20:13,159 Done drawing motif map. Please find KHDRBS2-[AG]ATAAA[AC].pdf file in the output/maps folder.
+2025-10-08 04:20:14,679 Max average height is: 0.012500
+2025-10-08 04:20:14,679 Max negPval is: 0.668861
+2025-10-08 04:20:14,757 Done drawing motif map. Please find RBMS1-[GT]ATATA[GC].pdf file in the output/maps folder.
+2025-10-08 04:20:16,348 Max average height is: 0.019048
+2025-10-08 04:20:16,348 Max negPval is: 1.426013
+2025-10-08 04:20:16,425 Done drawing motif map. Please find SF2-ASF-[AG]GAAGAAC.pdf file in the output/maps folder.
+2025-10-08 04:20:17,565 Max average height is: 0.066667
+2025-10-08 04:20:17,566 Max negPval is: 1.435331
+2025-10-08 04:20:17,629 Done drawing motif map. Please find BRUNOL4-[GT]GTGT[GT][GT].pdf file in the output/maps folder.
+2025-10-08 04:20:17,660 Max average height is: 0.050000
+2025-10-08 04:20:17,661 Max negPval is: 1.300043
+2025-10-08 04:20:17,732 Done drawing motif map. Please find LIN28A-[CT]GGAGG[AG].pdf file in the output/maps folder.
+2025-10-08 04:20:17,874 Max average height is: 0.028571
+2025-10-08 04:20:17,875 Max negPval is: 1.532131
+2025-10-08 04:20:17,939 Done drawing motif map. Please find RBMS3-[AC]TATA[GT][AC].pdf file in the output/maps folder.
+2025-10-08 04:20:18,168 Max average height is: 0.066667
+2025-10-08 04:20:18,168 Max negPval is: 1.176928
+2025-10-08 04:20:18,226 Done drawing motif map. Please find RBM5-[GC]AAGG[AG]G.pdf file in the output/maps folder.
+2025-10-08 04:20:19,051 Max average height is: 0.028571
+2025-10-08 04:20:19,052 Max negPval is: 1.843404
+2025-10-08 04:20:19,095 Max average height is: 0.025000
+2025-10-08 04:20:19,095 Max negPval is: 2.156165
+2025-10-08 04:20:19,110 Max average height is: 0.062500
+2025-10-08 04:20:19,111 Max negPval is: 1.982950
+2025-10-08 04:20:19,112 Done drawing motif map. Please find MATR3-[AC]ATCTT[AG].pdf file in the output/maps folder.
+2025-10-08 04:20:19,171 Done drawing motif map. Please find A1CF-[AT]TAATT[AG].pdf file in the output/maps folder.
+2025-10-08 04:20:19,186 Done drawing motif map. Please find FMR1-[GT]GACA[AG]G.pdf file in the output/maps folder.
+2025-10-08 04:20:19,274 Max average height is: 0.100000
+2025-10-08 04:20:19,274 Max negPval is: 3.663648
+2025-10-08 04:20:19,324 Done drawing motif map. Please find LIN28A-[ACT]GGAG[AT]A.pdf file in the output/maps folder.
+2025-10-08 04:20:20,817 Max average height is: 0.037500
+2025-10-08 04:20:20,817 Max negPval is: 1.584586
+2025-10-08 04:20:20,877 Done drawing motif map. Please find SNRPA-[AT]TGCAC[AG].pdf file in the output/maps folder.
+2025-10-08 04:20:21,001 Max average height is: 0.038095
+2025-10-08 04:20:21,001 Max negPval is: 1.392833
+2025-10-08 04:20:21,065 Done drawing motif map. Please find PABPC3-[AG]AAAAC[AC].pdf file in the output/maps folder.
+2025-10-08 04:20:21,190 Max average height is: 0.009524
+2025-10-08 04:20:21,190 Max negPval is: 0.639024
+2025-10-08 04:20:21,229 Done drawing motif map. Please find HNRNPA1-[AGT]TAGGG[AT].pdf file in the output/maps folder.
+2025-10-08 04:20:21,300 Max average height is: 0.057143
+2025-10-08 04:20:21,300 Max negPval is: 2.325019
+2025-10-08 04:20:21,332 Done drawing motif map. Please find HNRPLL-[AG]CA[ACT]ACA.pdf file in the output/maps folder.
+2025-10-08 04:20:21,768 Max average height is: 0.087500
+2025-10-08 04:20:21,787 Max negPval is: 5.691034
+2025-10-08 04:20:21,827 Done drawing motif map. Please find TIA1-[AT]TTTTT[CGT].pdf file in the output/maps folder.
+2025-10-08 04:20:22,262 Max average height is: 0.037500
+2025-10-08 04:20:22,262 Max negPval is: 1.716617
+2025-10-08 04:20:22,308 Done drawing motif map. Please find RBM41-[AT]TAC[AT]T[GT].pdf file in the output/maps folder.
+2025-10-08 04:20:22,941 Max average height is: 0.047619
+2025-10-08 04:20:22,941 Max negPval is: 0.953889
+2025-10-08 04:20:22,977 Done drawing motif map. Please find RBM3-[AG]A[AGT]AC[GT]A.pdf file in the output/maps folder.
+2025-10-08 04:20:23,168 Max average height is: 0.037500
+2025-10-08 04:20:23,168 Max negPval is: 0.929539
+2025-10-08 04:20:23,212 Done drawing motif map. Please find 9G8-[AT]GGAC[AG]A.pdf file in the output/maps folder.
+2025-10-08 04:20:23,686 Max average height is: 0.133333
+2025-10-08 04:20:23,687 Max negPval is: 0.957637
+2025-10-08 04:20:23,724 Done drawing motif map. Please find RBM46-[AG]AT[GC]A[AT][AGT].pdf file in the output/maps folder.
+2025-10-08 04:20:23,854 Max average height is: 0.025000
+2025-10-08 04:20:23,854 Max negPval is: 0.768467
+2025-10-08 04:20:23,894 Done drawing motif map. Please find RBFOX1-[AT]GCATG[AC].pdf file in the output/maps folder.
+2025-10-08 04:20:24,328 Max average height is: 0.087500
+2025-10-08 04:20:24,328 Max negPval is: 5.756990
+2025-10-08 04:20:24,359 Done drawing motif map. Please find HNRNPC-[ACT]TTTTT[GT].pdf file in the output/maps folder.
+2025-10-08 04:20:24,456 Max average height is: 0.038095
+2025-10-08 04:20:24,457 Max negPval is: 1.162209
+2025-10-08 04:20:24,499 Done drawing motif map. Please find ZNF638-[CGT]GTT[GC][GT]T.pdf file in the output/maps folder.
+2025-10-08 04:20:25,703 Max average height is: 0.009524
+2025-10-08 04:20:25,703 Max negPval is: 0.639024
+2025-10-08 04:20:25,746 Done drawing motif map. Please find HNRNPA1L2-[AGT]TAGGG[AT].pdf file in the output/maps folder.
+2025-10-08 04:20:25,749 Max average height is: 0.009524
+2025-10-08 04:20:25,750 Max negPval is: 0.639024
+2025-10-08 04:20:25,787 Done drawing motif map. Please find HNRNPA2B1-[AGT]TAGGG[AT].pdf file in the output/maps folder.
+2025-10-08 04:20:26,892 Max average height is: 0.087500
+2025-10-08 04:20:26,892 Max negPval is: 5.756990
+2025-10-08 04:20:26,933 Done drawing motif map. Please find HNRNPCL1-[ACT]TTTTT[GT].pdf file in the output/maps folder.
+2025-10-08 04:20:27,250 Max average height is: 0.038095
+2025-10-08 04:20:27,250 Max negPval is: 1.419530
+2025-10-08 04:20:27,293 Done drawing motif map. Please find RBMS3-[ACT]ATATA.pdf file in the output/maps folder.
+2025-10-08 04:20:27,709 Max average height is: 0.085714
+2025-10-08 04:20:27,710 Max negPval is: 2.720653
+2025-10-08 04:20:27,747 Done drawing motif map. Please find RBM6-[ACT]ATCCA[AG].pdf file in the output/maps folder.
+2025-10-08 04:20:28,257 Max average height is: 0.062500
+2025-10-08 04:20:28,257 Max negPval is: 3.491981
+2025-10-08 04:20:28,286 Done drawing motif map. Please find PPRC1-[GC][GC]GCGC[GC].pdf file in the output/maps folder.
+2025-10-08 04:20:28,445 Max average height is: 0.104762
+2025-10-08 04:20:28,446 Max negPval is: 1.777076
+2025-10-08 04:20:28,519 Done drawing motif map. Please find RBM24-[AT]G[AT]GTG[AGT].pdf file in the output/maps folder.
+2025-10-08 04:20:29,452 Max average height is: 0.161905
+2025-10-08 04:20:29,473 Max negPval is: 1.979462
+2025-10-08 04:20:29,505 Done drawing motif map. Please find FXR2-[AGT]GAC[AG][AG][AG].pdf file in the output/maps folder.
+2025-10-08 04:20:31,426 Max average height is: 0.125000
+2025-10-08 04:20:31,426 Max negPval is: 2.049108
+2025-10-08 04:20:31,460 Done drawing motif map. Please find SFPQ-[GT]T[AG][AG]T[GT][GT].pdf file in the output/maps folder.
+2025-10-08 04:20:31,639 Max average height is: 0.057143
+2025-10-08 04:20:31,639 Max negPval is: 1.987770
+2025-10-08 04:20:31,673 Done drawing motif map. Please find ZC3H10-[GC][GC]AGCG[AC].pdf file in the output/maps folder.
+2025-10-08 04:20:31,753 Max average height is: 0.250000
+2025-10-08 04:20:31,753 Max negPval is: 1.161719
+2025-10-08 04:20:32,265 Done drawing motif map. Please find SRSF9-[GT]G[AG][AT]G[GC][AC].pdf file in the output/maps folder.
+2025-10-08 04:20:33,738 Max average height is: 0.062500
+2025-10-08 04:20:33,738 Max negPval is: 3.200801
+2025-10-08 04:20:33,744 Done drawing motif map. Please find RBM8A-[AG][CT]GCGC[CGT].pdf file in the output/maps folder.
+2025-10-08 04:20:35,520 Max average height is: 0.028571
+2025-10-08 04:20:35,520 Max negPval is: 1.333822
+2025-10-08 04:20:35,545 Done drawing motif map. Please find TUT1-[AC][AG]ATACT.pdf file in the output/maps folder.
+2025-10-08 04:20:36,977 Max average height is: 0.038095
+2025-10-08 04:20:36,977 Max negPval is: 0.963607
+2025-10-08 04:20:37,017 Done drawing motif map. Please find SNRNP70-[AG][AT]TCAAG.pdf file in the output/maps folder.
+2025-10-08 04:20:38,326 Max average height is: 0.047619
+2025-10-08 04:20:38,326 Max negPval is: 1.126060
+2025-10-08 04:20:38,340 Done drawing motif map. Please find RBM38-[GT][GT]GTGT[GT].pdf file in the output/maps folder.
+2025-10-08 04:20:39,766 Max average height is: 0.137500
+2025-10-08 04:20:39,784 Max negPval is: 1.118208
+2025-10-08 04:20:39,810 Done drawing motif map. Please find SRp55-[CT][CT][AT]C[AT][GC]G.pdf file in the output/maps folder.
+2025-10-08 04:20:40,383 Max average height is: 0.112500
+2025-10-08 04:20:40,383 Max negPval is: 4.404613
+2025-10-08 04:20:40,411 Done drawing motif map. Please find PTBP1-[ACT][CT]TTT[CT]T.pdf file in the output/maps folder.
+2025-10-08 04:20:40,450 Max average height is: 0.438095
+2025-10-08 04:20:40,450 Max negPval is: 4.841678
+2025-10-08 04:20:40,457 Done drawing motif map. Please find SRp20-[AT]C[AT][AT]C.pdf file in the output/maps folder.
+2025-10-08 04:20:41,239 Max average height is: 0.150000
+2025-10-08 04:20:41,239 Max negPval is: 1.058847
+2025-10-08 04:20:41,246 Done drawing motif map. Please find IGF2BP2-[ACG][AC]A[ACT][AT]CA.pdf file in the output/maps folder.
+2025-10-08 04:20:41,494 Max average height is: 0.085714
+2025-10-08 04:20:41,494 Max negPval is: 1.143141
+2025-10-08 04:20:41,500 Done drawing motif map. Please find ENOX1-[ACT][AG][GT]ACAG.pdf file in the output/maps folder.
+2025-10-08 04:20:41,611 Max average height is: 0.412500
+2025-10-08 04:20:41,611 Max negPval is: 3.556316
+2025-10-08 04:20:41,618 Done drawing motif map. Please find SRp40-[CT][AG]C[AG][GT][AC].pdf file in the output/maps folder.
+2025-10-08 04:20:41,695 Done drawing node structure
+2025-10-08 04:20:41,851 Done drawing plot box
+2025-10-08 04:20:41,852 Done plotRegions function
+2025-10-08 04:20:41,853 Done plotRegions function
+2025-10-08 04:20:41,857 Done plotRegions function
+2025-10-08 04:20:41,863 Done plotRegions function
+2025-10-08 04:20:41,882 Done plotRegions function
+2025-10-08 04:20:41,883 Done plotRegions function
+2025-10-08 04:20:41,887 Done plotRegions function
+2025-10-08 04:20:41,888 Done plotRegions function
+2025-10-08 04:20:41,891 Done drawing acutal plots
+2025-10-08 04:20:43,577 Done drawing node structure
+2025-10-08 04:20:43,737 Done drawing plot box
+2025-10-08 04:20:43,738 Done plotRegions function
+2025-10-08 04:20:43,739 Done plotRegions function
+2025-10-08 04:20:43,743 Done plotRegions function
+2025-10-08 04:20:43,749 Done plotRegions function
+2025-10-08 04:20:43,769 Done plotRegions function
+2025-10-08 04:20:43,770 Done plotRegions function
+2025-10-08 04:20:43,775 Done plotRegions function
+2025-10-08 04:20:43,776 Done plotRegions function
+2025-10-08 04:20:43,779 Done drawing acutal plots
+2025-10-08 04:20:45,080 Done drawing node structure
+2025-10-08 04:20:45,238 Done drawing plot box
+2025-10-08 04:20:45,239 Done plotRegions function
+2025-10-08 04:20:45,240 Done plotRegions function
+2025-10-08 04:20:45,244 Done plotRegions function
+2025-10-08 04:20:45,250 Done plotRegions function
+2025-10-08 04:20:45,269 Done plotRegions function
+2025-10-08 04:20:45,270 Done plotRegions function
+2025-10-08 04:20:45,274 Done plotRegions function
+2025-10-08 04:20:45,275 Done plotRegions function
+2025-10-08 04:20:45,278 Done drawing acutal plots
+2025-10-08 04:20:46,542 Done drawing node structure
+2025-10-08 04:20:46,701 Done drawing plot box
+2025-10-08 04:20:46,701 Done plotRegions function
+2025-10-08 04:20:46,702 Done plotRegions function
+2025-10-08 04:20:46,706 Done plotRegions function
+2025-10-08 04:20:46,712 Done plotRegions function
+2025-10-08 04:20:46,729 Done plotRegions function
+2025-10-08 04:20:46,730 Done plotRegions function
+2025-10-08 04:20:46,734 Done plotRegions function
+2025-10-08 04:20:46,735 Done plotRegions function
+2025-10-08 04:20:46,738 Done drawing acutal plots
+2025-10-08 04:20:50,579 Done drawing node structure
+2025-10-08 04:20:51,284 Done drawing plot box
+2025-10-08 04:20:51,285 Done plotRegions function
+2025-10-08 04:20:51,286 Done plotRegions function
+2025-10-08 04:20:51,291 Done plotRegions function
+2025-10-08 04:20:51,340 Done plotRegions function
+2025-10-08 04:20:51,479 Done plotRegions function
+2025-10-08 04:20:51,480 Done plotRegions function
+2025-10-08 04:20:51,508 Done plotRegions function
+2025-10-08 04:20:51,534 Done plotRegions function
+2025-10-08 04:20:51,537 Done drawing acutal plots
+2025-10-08 04:20:58,817 Done drawing node structure
+2025-10-08 04:20:59,220 Done drawing plot box
+2025-10-08 04:20:59,221 Done plotRegions function
+2025-10-08 04:20:59,222 Done plotRegions function
+2025-10-08 04:20:59,226 Done plotRegions function
+2025-10-08 04:20:59,240 Done plotRegions function
+2025-10-08 04:20:59,348 Done plotRegions function
+2025-10-08 04:20:59,349 Done plotRegions function
+2025-10-08 04:20:59,378 Done plotRegions function
+2025-10-08 04:20:59,408 Done plotRegions function
+2025-10-08 04:20:59,411 Done drawing acutal plots
+2025-10-08 04:21:01,831 Done drawing node structure
+2025-10-08 04:21:01,994 Done drawing plot box
+2025-10-08 04:21:01,994 Done plotRegions function
+2025-10-08 04:21:01,995 Done plotRegions function
+2025-10-08 04:21:02,004 Done plotRegions function
+2025-10-08 04:21:02,024 Done plotRegions function
+2025-10-08 04:21:02,180 Done plotRegions function
+2025-10-08 04:21:02,195 Done plotRegions function
+2025-10-08 04:21:02,211 Done plotRegions function
+2025-10-08 04:21:02,212 Done plotRegions function
+2025-10-08 04:21:02,221 Done drawing acutal plots
+2025-10-08 04:21:07,091 Done drawing node structure
+2025-10-08 04:21:07,607 Done drawing plot box
+2025-10-08 04:21:07,608 Done plotRegions function
+2025-10-08 04:21:07,609 Done plotRegions function
+2025-10-08 04:21:07,613 Done plotRegions function
+2025-10-08 04:21:07,645 Done plotRegions function
+2025-10-08 04:21:07,746 Done plotRegions function
+2025-10-08 04:21:07,774 Done plotRegions function
+2025-10-08 04:21:07,798 Done plotRegions function
+2025-10-08 04:21:07,799 Done plotRegions function
+2025-10-08 04:21:07,803 Done drawing acutal plots
+2025-10-08 04:21:12,307 Done drawing node structure
+2025-10-08 04:21:12,584 Done drawing plot box
+2025-10-08 04:21:12,584 Done plotRegions function
+2025-10-08 04:21:12,585 Done plotRegions function
+2025-10-08 04:21:12,590 Done plotRegions function
+2025-10-08 04:21:12,596 Done plotRegions function
+2025-10-08 04:21:12,623 Done plotRegions function
+2025-10-08 04:21:12,625 Done plotRegions function
+2025-10-08 04:21:12,648 Done plotRegions function
+2025-10-08 04:21:12,649 Done plotRegions function
+2025-10-08 04:21:12,652 Done drawing acutal plots
+2025-10-08 04:21:19,609 Done drawing node structure
+2025-10-08 04:21:19,949 Done drawing plot box
+2025-10-08 04:21:19,949 Done plotRegions function
+2025-10-08 04:21:19,950 Done plotRegions function
+2025-10-08 04:21:19,955 Done plotRegions function
+2025-10-08 04:21:19,968 Done plotRegions function
+2025-10-08 04:21:20,054 Done plotRegions function
+2025-10-08 04:21:20,056 Done plotRegions function
+2025-10-08 04:21:20,059 Done plotRegions function
+2025-10-08 04:21:20,080 Done plotRegions function
+2025-10-08 04:21:20,084 Done drawing acutal plots
+2025-10-08 04:21:26,799 Done drawing node structure
+2025-10-08 04:21:27,696 Done drawing plot box
+2025-10-08 04:21:27,696 Done plotRegions function
+2025-10-08 04:21:27,698 Done plotRegions function
+2025-10-08 04:21:27,714 Done plotRegions function
+2025-10-08 04:21:27,761 Done plotRegions function
+2025-10-08 04:21:27,956 Done plotRegions function
+2025-10-08 04:21:27,957 Done plotRegions function
+2025-10-08 04:21:27,989 Done plotRegions function
+2025-10-08 04:21:28,022 Done plotRegions function
+2025-10-08 04:21:28,058 Done drawing acutal plots
+2025-10-08 04:21:36,887 Done drawing node structure
+2025-10-08 04:21:37,590 Done drawing plot box
+2025-10-08 04:21:37,590 Done plotRegions function
+2025-10-08 04:21:37,592 Done plotRegions function
+2025-10-08 04:21:37,596 Done plotRegions function
+2025-10-08 04:21:37,630 Done plotRegions function
+2025-10-08 04:21:37,741 Done plotRegions function
+2025-10-08 04:21:37,766 Done plotRegions function
+2025-10-08 04:21:37,794 Done plotRegions function
+2025-10-08 04:21:37,795 Done plotRegions function
+2025-10-08 04:21:37,822 Done drawing acutal plots
+2025-10-08 04:21:46,205 Done drawing node structure
+2025-10-08 04:21:46,860 Done drawing plot box
+2025-10-08 04:21:46,860 Done plotRegions function
+2025-10-08 04:21:46,861 Done plotRegions function
+2025-10-08 04:21:46,865 Done plotRegions function
+2025-10-08 04:21:46,888 Done plotRegions function
+2025-10-08 04:21:47,035 Done plotRegions function
+2025-10-08 04:21:47,036 Done plotRegions function
+2025-10-08 04:21:47,068 Done plotRegions function
+2025-10-08 04:21:47,097 Done plotRegions function
+2025-10-08 04:21:47,101 Done drawing acutal plots
+2025-10-08 04:21:55,082 Done drawing node structure
+2025-10-08 04:21:55,628 Done drawing plot box
+2025-10-08 04:21:55,629 Done plotRegions function
+2025-10-08 04:21:55,630 Done plotRegions function
+2025-10-08 04:21:55,634 Done plotRegions function
+2025-10-08 04:21:55,658 Done plotRegions function
+2025-10-08 04:21:55,791 Done plotRegions function
+2025-10-08 04:21:55,792 Done plotRegions function
+2025-10-08 04:21:55,820 Done plotRegions function
+2025-10-08 04:21:55,821 Done plotRegions function
+2025-10-08 04:21:55,850 Done drawing acutal plots
+2025-10-08 04:22:05,463 Done drawing node structure
+2025-10-08 04:22:06,000 Done drawing plot box
+2025-10-08 04:22:06,001 Done plotRegions function
+2025-10-08 04:22:06,002 Done plotRegions function
+2025-10-08 04:22:06,006 Done plotRegions function
+2025-10-08 04:22:06,025 Done plotRegions function
+2025-10-08 04:22:06,153 Done plotRegions function
+2025-10-08 04:22:06,157 Done plotRegions function
+2025-10-08 04:22:06,169 Done plotRegions function
+2025-10-08 04:22:06,170 Done plotRegions function
+2025-10-08 04:22:06,190 Done drawing acutal plots
+2025-10-08 04:22:18,392 Done drawing node structure
+2025-10-08 04:22:19,696 Done drawing plot box
+2025-10-08 04:22:19,696 Done plotRegions function
+2025-10-08 04:22:19,698 Done plotRegions function
+2025-10-08 04:22:19,704 Done plotRegions function
+2025-10-08 04:22:19,761 Done plotRegions function
+2025-10-08 04:22:20,053 Done plotRegions function
+2025-10-08 04:22:20,054 Done plotRegions function
+2025-10-08 04:22:20,126 Done plotRegions function
+2025-10-08 04:22:20,127 Done plotRegions function
+2025-10-08 04:22:20,175 Done drawing acutal plots
+2025-10-08 04:22:38,827 Done drawing node structure
+2025-10-08 04:22:40,124 Done drawing plot box
+2025-10-08 04:22:40,124 Done plotRegions function
+2025-10-08 04:22:40,125 Done plotRegions function
+2025-10-08 04:22:40,131 Done plotRegions function
+2025-10-08 04:22:40,137 Done plotRegions function
+2025-10-08 04:22:40,474 Done plotRegions function
+2025-10-08 04:22:40,475 Done plotRegions function
+2025-10-08 04:22:40,534 Done plotRegions function
+2025-10-08 04:22:40,535 Done plotRegions function
+2025-10-08 04:22:40,619 Done drawing acutal plots
+2025-10-08 04:22:59,954 Done drawing node structure
+2025-10-08 04:23:01,144 Done drawing plot box
+2025-10-08 04:23:01,144 Done plotRegions function
+2025-10-08 04:23:01,146 Done plotRegions function
+2025-10-08 04:23:01,154 Done plotRegions function
+2025-10-08 04:23:01,208 Done plotRegions function
+2025-10-08 04:23:01,501 Done plotRegions function
+2025-10-08 04:23:01,558 Done plotRegions function
+2025-10-08 04:23:01,595 Done plotRegions function
+2025-10-08 04:23:01,596 Done plotRegions function
+2025-10-08 04:23:01,659 Done drawing acutal plots
+2025-10-08 04:23:20,581 Done drawing node structure
+2025-10-08 04:23:22,065 Done drawing plot box
+2025-10-08 04:23:22,065 Done plotRegions function
+2025-10-08 04:23:22,067 Done plotRegions function
+2025-10-08 04:23:22,074 Done plotRegions function
+2025-10-08 04:23:22,136 Done plotRegions function
+2025-10-08 04:23:22,434 Done plotRegions function
+2025-10-08 04:23:22,436 Done plotRegions function
+2025-10-08 04:23:22,494 Done plotRegions function
+2025-10-08 04:23:22,496 Done plotRegions function
+2025-10-08 04:23:22,571 Done drawing acutal plots
+2025-10-08 04:23:37,533 Done drawing node structure
+2025-10-08 04:23:38,274 Done drawing plot box
+2025-10-08 04:23:38,274 Done plotRegions function
+2025-10-08 04:23:38,275 Done plotRegions function
+2025-10-08 04:23:38,280 Done plotRegions function
+2025-10-08 04:23:38,300 Done plotRegions function
+2025-10-08 04:23:38,455 Done plotRegions function
+2025-10-08 04:23:38,457 Done plotRegions function
+2025-10-08 04:23:38,488 Done plotRegions function
+2025-10-08 04:23:38,518 Done plotRegions function
+2025-10-08 04:23:38,549 Done drawing acutal plots
+2025-10-08 04:23:49,301 Done drawing node structure
+2025-10-08 04:23:50,030 Done drawing plot box
+2025-10-08 04:23:50,031 Done plotRegions function
+2025-10-08 04:23:50,032 Done plotRegions function
+2025-10-08 04:23:50,037 Done plotRegions function
+2025-10-08 04:23:50,047 Done plotRegions function
+2025-10-08 04:23:50,248 Done plotRegions function
+2025-10-08 04:23:50,250 Done plotRegions function
+2025-10-08 04:23:50,279 Done plotRegions function
+2025-10-08 04:23:50,280 Done plotRegions function
+2025-10-08 04:23:50,316 Done drawing acutal plots
+2025-10-08 04:24:00,014 Done drawing node structure
+2025-10-08 04:24:00,698 Done drawing plot box
+2025-10-08 04:24:00,699 Done plotRegions function
+2025-10-08 04:24:00,700 Done plotRegions function
+2025-10-08 04:24:00,704 Done plotRegions function
+2025-10-08 04:24:00,715 Done plotRegions function
+2025-10-08 04:24:00,855 Done plotRegions function
+2025-10-08 04:24:00,857 Done plotRegions function
+2025-10-08 04:24:00,942 Done plotRegions function
+2025-10-08 04:24:00,943 Done plotRegions function
+2025-10-08 04:24:00,974 Done drawing acutal plots
+2025-10-08 04:24:12,714 Done drawing node structure
+2025-10-08 04:24:14,510 Done drawing plot box
+2025-10-08 04:24:14,510 Done plotRegions function
+2025-10-08 04:24:14,512 Done plotRegions function
+2025-10-08 04:24:14,516 Done plotRegions function
+2025-10-08 04:24:14,587 Done plotRegions function
+2025-10-08 04:24:14,893 Done plotRegions function
+2025-10-08 04:24:14,895 Done plotRegions function
+2025-10-08 04:24:14,971 Done plotRegions function
+2025-10-08 04:24:14,972 Done plotRegions function
+2025-10-08 04:24:15,030 Done drawing acutal plots
+2025-10-08 04:24:33,818 Done drawing node structure
+2025-10-08 04:24:35,037 Done drawing plot box
+2025-10-08 04:24:35,037 Done plotRegions function
+2025-10-08 04:24:35,038 Done plotRegions function
+2025-10-08 04:24:35,047 Done plotRegions function
+2025-10-08 04:24:35,100 Done plotRegions function
+2025-10-08 04:24:35,352 Done plotRegions function
+2025-10-08 04:24:35,354 Done plotRegions function
+2025-10-08 04:24:35,442 Done plotRegions function
+2025-10-08 04:24:35,443 Done plotRegions function
+2025-10-08 04:24:35,482 Done drawing acutal plots
+2025-10-08 04:24:51,034 Done drawing node structure
+2025-10-08 04:24:52,030 Done drawing plot box
+2025-10-08 04:24:52,030 Done plotRegions function
+2025-10-08 04:24:52,032 Done plotRegions function
+2025-10-08 04:24:52,036 Done plotRegions function
+2025-10-08 04:24:52,078 Done plotRegions function
+2025-10-08 04:24:52,270 Done plotRegions function
+2025-10-08 04:24:52,271 Done plotRegions function
+2025-10-08 04:24:52,307 Done plotRegions function
+2025-10-08 04:24:52,329 Done plotRegions function
+2025-10-08 04:24:52,332 Done drawing acutal plots
+2025-10-08 04:25:07,019 Done drawing node structure
+2025-10-08 04:25:07,968 Done drawing plot box
+2025-10-08 04:25:07,968 Done plotRegions function
+2025-10-08 04:25:07,970 Done plotRegions function
+2025-10-08 04:25:07,974 Done plotRegions function
+2025-10-08 04:25:07,980 Done plotRegions function
+2025-10-08 04:25:08,195 Done plotRegions function
+2025-10-08 04:25:08,196 Done plotRegions function
+2025-10-08 04:25:08,236 Done plotRegions function
+2025-10-08 04:25:08,273 Done plotRegions function
+2025-10-08 04:25:08,277 Done drawing acutal plots
+2025-10-08 04:25:20,386 Done drawing node structure
+2025-10-08 04:25:21,226 Done drawing plot box
+2025-10-08 04:25:21,227 Done plotRegions function
+2025-10-08 04:25:21,228 Done plotRegions function
+2025-10-08 04:25:21,341 Done plotRegions function
+2025-10-08 04:25:21,408 Done plotRegions function
+2025-10-08 04:25:21,582 Done plotRegions function
+2025-10-08 04:25:21,584 Done plotRegions function
+2025-10-08 04:25:21,619 Done plotRegions function
+2025-10-08 04:25:21,621 Done plotRegions function
+2025-10-08 04:25:21,656 Done drawing acutal plots
+2025-10-08 04:25:35,991 Done drawing node structure
+2025-10-08 04:25:37,391 Done drawing plot box
+2025-10-08 04:25:37,392 Done plotRegions function
+2025-10-08 04:25:37,393 Done plotRegions function
+2025-10-08 04:25:37,397 Done plotRegions function
+2025-10-08 04:25:37,464 Done plotRegions function
+2025-10-08 04:25:37,997 Done plotRegions function
+2025-10-08 04:25:37,999 Done plotRegions function
+2025-10-08 04:25:38,050 Done plotRegions function
+2025-10-08 04:25:38,051 Done plotRegions function
+2025-10-08 04:25:38,115 Done drawing acutal plots
+2025-10-08 04:25:57,808 Done drawing node structure
+2025-10-08 04:25:59,218 Done drawing plot box
+2025-10-08 04:25:59,218 Done plotRegions function
+2025-10-08 04:25:59,219 Done plotRegions function
+2025-10-08 04:25:59,224 Done plotRegions function
+2025-10-08 04:25:59,295 Done plotRegions function
+2025-10-08 04:25:59,602 Done plotRegions function
+2025-10-08 04:25:59,604 Done plotRegions function
+2025-10-08 04:25:59,644 Done plotRegions function
+2025-10-08 04:25:59,718 Done plotRegions function
+2025-10-08 04:25:59,721 Done drawing acutal plots
+2025-10-08 04:26:19,257 Done drawing node structure
+2025-10-08 04:26:20,510 Done drawing plot box
+2025-10-08 04:26:20,510 Done plotRegions function
+2025-10-08 04:26:20,511 Done plotRegions function
+2025-10-08 04:26:20,516 Done plotRegions function
+2025-10-08 04:26:20,574 Done plotRegions function
+2025-10-08 04:26:20,800 Done plotRegions function
+2025-10-08 04:26:20,866 Done plotRegions function
+2025-10-08 04:26:20,922 Done plotRegions function
+2025-10-08 04:26:20,923 Done plotRegions function
+2025-10-08 04:26:20,978 Done drawing acutal plots
+2025-10-08 04:26:36,829 Done drawing node structure
+2025-10-08 04:26:37,588 Done drawing plot box
+2025-10-08 04:26:37,588 Done plotRegions function
+2025-10-08 04:26:37,590 Done plotRegions function
+2025-10-08 04:26:37,594 Done plotRegions function
+2025-10-08 04:26:37,628 Done plotRegions function
+2025-10-08 04:26:37,762 Done plotRegions function
+2025-10-08 04:26:37,764 Done plotRegions function
+2025-10-08 04:26:37,791 Done plotRegions function
+2025-10-08 04:26:37,793 Done plotRegions function
+2025-10-08 04:26:37,820 Done drawing acutal plots
+2025-10-08 04:26:44,332 Done drawing node structure
+2025-10-08 04:26:44,732 Done drawing plot box
+2025-10-08 04:26:44,733 Done plotRegions function
+2025-10-08 04:26:44,734 Done plotRegions function
+2025-10-08 04:26:44,738 Done plotRegions function
+2025-10-08 04:26:44,754 Done plotRegions function
+2025-10-08 04:26:44,818 Done plotRegions function
+2025-10-08 04:26:44,820 Done plotRegions function
+2025-10-08 04:26:44,843 Done plotRegions function
+2025-10-08 04:26:44,845 Done plotRegions function
+2025-10-08 04:26:44,868 Done drawing acutal plots
+2025-10-08 04:26:48,855 Done drawing node structure
+2025-10-08 04:26:49,246 Done drawing plot box
+2025-10-08 04:26:49,246 Done plotRegions function
+2025-10-08 04:26:49,247 Done plotRegions function
+2025-10-08 04:26:49,252 Done plotRegions function
+2025-10-08 04:26:49,258 Done plotRegions function
+2025-10-08 04:26:49,330 Done plotRegions function
+2025-10-08 04:26:49,351 Done plotRegions function
+2025-10-08 04:26:49,367 Done plotRegions function
+2025-10-08 04:26:49,368 Done plotRegions function
+2025-10-08 04:26:49,390 Done drawing acutal plots
+2025-10-08 04:27:02,373 Done drawing node structure
+2025-10-08 04:27:03,612 Done drawing plot box
+2025-10-08 04:27:03,613 Done plotRegions function
+2025-10-08 04:27:03,614 Done plotRegions function
+2025-10-08 04:27:03,618 Done plotRegions function
+2025-10-08 04:27:03,724 Done plotRegions function
+2025-10-08 04:27:03,988 Done plotRegions function
+2025-10-08 04:27:04,041 Done plotRegions function
+2025-10-08 04:27:04,045 Done plotRegions function
+2025-10-08 04:27:04,102 Done plotRegions function
+2025-10-08 04:27:04,127 Done drawing acutal plots
+2025-10-08 04:27:27,844 Done drawing node structure
+2025-10-08 04:27:29,556 Done drawing plot box
+2025-10-08 04:27:29,556 Done plotRegions function
+2025-10-08 04:27:29,558 Done plotRegions function
+2025-10-08 04:27:29,566 Done plotRegions function
+2025-10-08 04:27:29,628 Done plotRegions function
+2025-10-08 04:27:29,959 Done plotRegions function
+2025-10-08 04:27:29,961 Done plotRegions function
+2025-10-08 04:27:30,028 Done plotRegions function
+2025-10-08 04:27:30,094 Done plotRegions function
+2025-10-08 04:27:30,161 Done drawing acutal plots
+2025-10-08 04:27:53,957 Done drawing node structure
+2025-10-08 04:27:55,544 Done drawing plot box
+2025-10-08 04:27:55,544 Done plotRegions function
+2025-10-08 04:27:55,545 Done plotRegions function
+2025-10-08 04:27:55,554 Done plotRegions function
+2025-10-08 04:27:55,623 Done plotRegions function
+2025-10-08 04:27:55,955 Done plotRegions function
+2025-10-08 04:27:55,956 Done plotRegions function
+2025-10-08 04:27:56,024 Done plotRegions function
+2025-10-08 04:27:56,090 Done plotRegions function
+2025-10-08 04:27:56,093 Done drawing acutal plots
+2025-10-08 04:28:19,004 Done drawing node structure
+2025-10-08 04:28:20,617 Done drawing plot box
+2025-10-08 04:28:20,617 Done plotRegions function
+2025-10-08 04:28:20,618 Done plotRegions function
+2025-10-08 04:28:20,623 Done plotRegions function
+2025-10-08 04:28:20,695 Done plotRegions function
+2025-10-08 04:28:21,034 Done plotRegions function
+2025-10-08 04:28:21,035 Done plotRegions function
+2025-10-08 04:28:21,103 Done plotRegions function
+2025-10-08 04:28:21,104 Done plotRegions function
+2025-10-08 04:28:21,171 Done drawing acutal plots
+2025-10-08 04:28:43,161 Done drawing node structure
+2025-10-08 04:28:44,393 Done drawing plot box
+2025-10-08 04:28:44,394 Done plotRegions function
+2025-10-08 04:28:44,395 Done plotRegions function
+2025-10-08 04:28:44,399 Done plotRegions function
+2025-10-08 04:28:44,472 Done plotRegions function
+2025-10-08 04:28:44,748 Done plotRegions function
+2025-10-08 04:28:44,813 Done plotRegions function
+2025-10-08 04:28:44,816 Done plotRegions function
+2025-10-08 04:28:44,921 Done plotRegions function
+2025-10-08 04:28:44,925 Done drawing acutal plots
+2025-10-08 04:29:06,287 Done drawing node structure
+2025-10-08 04:29:07,661 Done drawing plot box
+2025-10-08 04:29:07,661 Done plotRegions function
+2025-10-08 04:29:07,662 Done plotRegions function
+2025-10-08 04:29:07,671 Done plotRegions function
+2025-10-08 04:29:07,725 Done plotRegions function
+2025-10-08 04:29:07,953 Done plotRegions function
+2025-10-08 04:29:07,954 Done plotRegions function
+2025-10-08 04:29:08,055 Done plotRegions function
+2025-10-08 04:29:08,056 Done plotRegions function
+2025-10-08 04:29:08,097 Done drawing acutal plots
+2025-10-08 04:29:25,024 Done drawing node structure
+2025-10-08 04:29:26,077 Done drawing plot box
+2025-10-08 04:29:26,078 Done plotRegions function
+2025-10-08 04:29:26,079 Done plotRegions function
+2025-10-08 04:29:26,088 Done plotRegions function
+2025-10-08 04:29:26,137 Done plotRegions function
+2025-10-08 04:29:26,348 Done plotRegions function
+2025-10-08 04:29:26,377 Done plotRegions function
+2025-10-08 04:29:26,417 Done plotRegions function
+2025-10-08 04:29:26,419 Done plotRegions function
+2025-10-08 04:29:26,458 Done drawing acutal plots
+2025-10-08 04:29:39,079 Done drawing node structure
+2025-10-08 04:29:39,759 Done drawing plot box
+2025-10-08 04:29:39,759 Done plotRegions function
+2025-10-08 04:29:39,760 Done plotRegions function
+2025-10-08 04:29:39,765 Done plotRegions function
+2025-10-08 04:29:39,788 Done plotRegions function
+2025-10-08 04:29:39,927 Done plotRegions function
+2025-10-08 04:29:39,928 Done plotRegions function
+2025-10-08 04:29:39,956 Done plotRegions function
+2025-10-08 04:29:39,977 Done plotRegions function
+2025-10-08 04:29:39,980 Done drawing acutal plots
+2025-10-08 04:29:50,688 Done drawing node structure
+2025-10-08 04:29:51,898 Done drawing plot box
+2025-10-08 04:29:51,898 Done plotRegions function
+2025-10-08 04:29:51,900 Done plotRegions function
+2025-10-08 04:29:51,908 Done plotRegions function
+2025-10-08 04:29:51,914 Done plotRegions function
+2025-10-08 04:29:52,176 Done plotRegions function
+2025-10-08 04:29:52,177 Done plotRegions function
+2025-10-08 04:29:52,236 Done plotRegions function
+2025-10-08 04:29:52,237 Done plotRegions function
+2025-10-08 04:29:52,328 Done drawing acutal plots
+2025-10-08 04:30:09,687 Done drawing node structure
+2025-10-08 04:30:10,884 Done drawing plot box
+2025-10-08 04:30:10,884 Done plotRegions function
+2025-10-08 04:30:10,885 Done plotRegions function
+2025-10-08 04:30:10,890 Done plotRegions function
+2025-10-08 04:30:10,950 Done plotRegions function
+2025-10-08 04:30:11,205 Done plotRegions function
+2025-10-08 04:30:11,206 Done plotRegions function
+2025-10-08 04:30:11,258 Done plotRegions function
+2025-10-08 04:30:11,259 Done plotRegions function
+2025-10-08 04:30:11,300 Done drawing acutal plots
+2025-10-08 04:30:29,658 Done drawing node structure
+2025-10-08 04:30:30,889 Done drawing plot box
+2025-10-08 04:30:30,889 Done plotRegions function
+2025-10-08 04:30:30,890 Done plotRegions function
+2025-10-08 04:30:30,911 Done plotRegions function
+2025-10-08 04:30:31,002 Done plotRegions function
+2025-10-08 04:30:31,254 Done plotRegions function
+2025-10-08 04:30:31,255 Done plotRegions function
+2025-10-08 04:30:31,303 Done plotRegions function
+2025-10-08 04:30:31,304 Done plotRegions function
+2025-10-08 04:30:31,356 Done drawing acutal plots
+2025-10-08 04:30:46,061 Done drawing node structure
+2025-10-08 04:30:47,100 Done drawing plot box
+2025-10-08 04:30:47,101 Done plotRegions function
+2025-10-08 04:30:47,102 Done plotRegions function
+2025-10-08 04:30:47,110 Done plotRegions function
+2025-10-08 04:30:47,153 Done plotRegions function
+2025-10-08 04:30:47,367 Done plotRegions function
+2025-10-08 04:30:47,368 Done plotRegions function
+2025-10-08 04:30:47,412 Done plotRegions function
+2025-10-08 04:30:47,413 Done plotRegions function
+2025-10-08 04:30:47,455 Done drawing acutal plots
+2025-10-08 04:31:00,248 Done drawing node structure
+2025-10-08 04:31:01,200 Done drawing plot box
+2025-10-08 04:31:01,201 Done plotRegions function
+2025-10-08 04:31:01,202 Done plotRegions function
+2025-10-08 04:31:01,210 Done plotRegions function
+2025-10-08 04:31:01,254 Done plotRegions function
+2025-10-08 04:31:01,416 Done plotRegions function
+2025-10-08 04:31:01,454 Done plotRegions function
+2025-10-08 04:31:01,494 Done plotRegions function
+2025-10-08 04:31:01,495 Done plotRegions function
+2025-10-08 04:31:01,534 Done drawing acutal plots
+2025-10-08 04:31:12,418 Done drawing node structure
+2025-10-08 04:31:13,110 Done drawing plot box
+2025-10-08 04:31:13,111 Done plotRegions function
+2025-10-08 04:31:13,112 Done plotRegions function
+2025-10-08 04:31:13,116 Done plotRegions function
+2025-10-08 04:31:13,140 Done plotRegions function
+2025-10-08 04:31:13,298 Done plotRegions function
+2025-10-08 04:31:13,299 Done plotRegions function
+2025-10-08 04:31:13,331 Done plotRegions function
+2025-10-08 04:31:13,332 Done plotRegions function
+2025-10-08 04:31:13,363 Done drawing acutal plots
+2025-10-08 04:31:20,229 Done drawing node structure
+2025-10-08 04:31:20,669 Done drawing plot box
+2025-10-08 04:31:20,670 Done plotRegions function
+2025-10-08 04:31:20,671 Done plotRegions function
+2025-10-08 04:31:20,675 Done plotRegions function
+2025-10-08 04:31:20,693 Done plotRegions function
+2025-10-08 04:31:20,757 Done plotRegions function
+2025-10-08 04:31:20,759 Done plotRegions function
+2025-10-08 04:31:20,782 Done plotRegions function
+2025-10-08 04:31:20,784 Done plotRegions function
+2025-10-08 04:31:20,787 Done drawing acutal plots
+2025-10-08 04:31:25,085 Done drawing node structure
+2025-10-08 04:31:25,455 Done drawing plot box
+2025-10-08 04:31:25,456 Done plotRegions function
+2025-10-08 04:31:25,457 Done plotRegions function
+2025-10-08 04:31:25,461 Done plotRegions function
+2025-10-08 04:31:25,473 Done plotRegions function
+2025-10-08 04:31:25,524 Done plotRegions function
+2025-10-08 04:31:25,532 Done plotRegions function
+2025-10-08 04:31:25,540 Done plotRegions function
+2025-10-08 04:31:25,541 Done plotRegions function
+2025-10-08 04:31:25,544 Done drawing acutal plots
+2025-10-08 04:31:30,711 Done drawing node structure
+2025-10-08 04:31:31,525 Done drawing plot box
+2025-10-08 04:31:31,526 Done plotRegions function
+2025-10-08 04:31:31,527 Done plotRegions function
+2025-10-08 04:31:31,532 Done plotRegions function
+2025-10-08 04:31:31,538 Done plotRegions function
+2025-10-08 04:31:31,720 Done plotRegions function
+2025-10-08 04:31:31,798 Done plotRegions function
+2025-10-08 04:31:31,834 Done plotRegions function
+2025-10-08 04:31:31,835 Done plotRegions function
+2025-10-08 04:31:31,871 Done drawing acutal plots
+2025-10-08 04:31:45,144 Done drawing node structure
+2025-10-08 04:31:46,030 Done drawing plot box
+2025-10-08 04:31:46,031 Done plotRegions function
+2025-10-08 04:31:46,032 Done plotRegions function
+2025-10-08 04:31:46,036 Done plotRegions function
+2025-10-08 04:31:46,063 Done plotRegions function
+2025-10-08 04:31:46,242 Done plotRegions function
+2025-10-08 04:31:46,243 Done plotRegions function
+2025-10-08 04:31:46,279 Done plotRegions function
+2025-10-08 04:31:46,280 Done plotRegions function
+2025-10-08 04:31:46,315 Done drawing acutal plots
+2025-10-08 04:31:58,013 Done drawing node structure
+2025-10-08 04:31:58,706 Done drawing plot box
+2025-10-08 04:31:58,706 Done plotRegions function
+2025-10-08 04:31:58,708 Done plotRegions function
+2025-10-08 04:31:58,712 Done plotRegions function
+2025-10-08 04:31:58,747 Done plotRegions function
+2025-10-08 04:31:58,906 Done plotRegions function
+2025-10-08 04:31:58,907 Done plotRegions function
+2025-10-08 04:31:58,939 Done plotRegions function
+2025-10-08 04:31:58,940 Done plotRegions function
+2025-10-08 04:31:58,972 Done drawing acutal plots
+2025-10-08 04:32:08,600 Done drawing node structure
+2025-10-08 04:32:09,267 Done drawing plot box
+2025-10-08 04:32:09,267 Done plotRegions function
+2025-10-08 04:32:09,268 Done plotRegions function
+2025-10-08 04:32:09,276 Done plotRegions function
+2025-10-08 04:32:09,347 Done plotRegions function
+2025-10-08 04:32:09,499 Done plotRegions function
+2025-10-08 04:32:09,501 Done plotRegions function
+2025-10-08 04:32:09,536 Done plotRegions function
+2025-10-08 04:32:09,570 Done plotRegions function
+2025-10-08 04:32:09,605 Done drawing acutal plots
+2025-10-08 04:32:16,149 Done drawing node structure
+2025-10-08 04:32:16,296 Done drawing plot box
+2025-10-08 04:32:16,297 Done plotRegions function
+2025-10-08 04:32:16,298 Done plotRegions function
+2025-10-08 04:32:16,302 Done plotRegions function
+2025-10-08 04:32:16,309 Done plotRegions function
+2025-10-08 04:32:16,470 Done plotRegions function
+2025-10-08 04:32:16,471 Done plotRegions function
+2025-10-08 04:32:16,499 Done plotRegions function
+2025-10-08 04:32:16,500 Done plotRegions function
+2025-10-08 04:32:16,531 Done drawing acutal plots
+2025-10-08 04:32:27,499 Done drawing node structure
+2025-10-08 04:32:29,270 Done drawing plot box
+2025-10-08 04:32:29,270 Done plotRegions function
+2025-10-08 04:32:29,272 Done plotRegions function
+2025-10-08 04:32:29,276 Done plotRegions function
+2025-10-08 04:32:29,343 Done plotRegions function
+2025-10-08 04:32:29,630 Done plotRegions function
+2025-10-08 04:32:29,632 Done plotRegions function
+2025-10-08 04:32:29,680 Done plotRegions function
+2025-10-08 04:32:29,714 Done plotRegions function
+2025-10-08 04:32:29,717 Done drawing acutal plots
+2025-10-08 04:34:30,607 Done drawing node structure
+2025-10-08 04:34:49,866 Done drawing plot box
+2025-10-08 04:34:49,916 Done plotRegions function
+2025-10-08 04:34:49,943 Done plotRegions function
+2025-10-08 04:34:49,978 Done plotRegions function
+2025-10-08 04:34:50,014 Done plotRegions function
+2025-10-08 04:34:50,066 Done plotRegions function
+2025-10-08 04:34:50,102 Done plotRegions function
+2025-10-08 04:34:50,149 Done plotRegions function
+2025-10-08 04:34:50,198 Done plotRegions function
+2025-10-08 04:34:50,265 Done drawing acutal plots
+2025-10-08 04:35:16,931 Done drawing node structure
+2025-10-08 04:35:21,479 Done drawing plot box
+2025-10-08 04:35:21,588 Done plotRegions function
+2025-10-08 04:35:21,650 Done plotRegions function
+2025-10-08 04:35:21,730 Done plotRegions function
+2025-10-08 04:35:21,825 Done plotRegions function
+2025-10-08 04:35:21,953 Done plotRegions function
+2025-10-08 04:35:22,154 Done plotRegions function
+2025-10-08 04:35:22,358 Done plotRegions function
+2025-10-08 04:35:22,558 Done plotRegions function
+2025-10-08 04:35:22,761 Done drawing acutal plots
+2025-10-08 04:35:29,028 Done drawing node structure
+2025-10-08 04:35:29,512 Done drawing plot box
+2025-10-08 04:35:29,557 Done plotRegions function
+2025-10-08 04:35:29,559 Done plotRegions function
+2025-10-08 04:35:29,725 Done plotRegions function
+2025-10-08 04:35:29,771 Done plotRegions function
+2025-10-08 04:35:29,825 Done plotRegions function
+2025-10-08 04:35:29,826 Done plotRegions function
+2025-10-08 04:35:29,830 Done plotRegions function
+2025-10-08 04:35:29,831 Done plotRegions function
+2025-10-08 04:35:29,834 Done drawing acutal plots
+2025-10-08 04:35:32,850 Done drawing node structure
+2025-10-08 04:35:33,806 Done drawing plot box
+2025-10-08 04:35:33,857 Done plotRegions function
+2025-10-08 04:35:33,858 Done plotRegions function
+2025-10-08 04:35:33,862 Done plotRegions function
+2025-10-08 04:35:33,868 Done plotRegions function
+2025-10-08 04:35:33,900 Done plotRegions function
+2025-10-08 04:35:33,901 Done plotRegions function
+2025-10-08 04:35:33,904 Done plotRegions function
+2025-10-08 04:35:33,905 Done plotRegions function
+2025-10-08 04:35:33,908 Done drawing acutal plots
+2025-10-08 04:35:39,959 Done drawing node structure
+2025-10-08 04:35:40,427 Done drawing plot box
+2025-10-08 04:35:40,437 Done plotRegions function
+2025-10-08 04:35:40,439 Done plotRegions function
+2025-10-08 04:35:40,450 Done plotRegions function
+2025-10-08 04:35:40,480 Done plotRegions function
+2025-10-08 04:35:40,560 Done plotRegions function
+2025-10-08 04:35:40,561 Done plotRegions function
+2025-10-08 04:35:40,589 Done plotRegions function
+2025-10-08 04:35:40,590 Done plotRegions function
+2025-10-08 04:35:40,631 Done drawing acutal plots
+2025-10-08 04:35:44,603 Done drawing node structure
+2025-10-08 04:35:45,624 Done drawing plot box
+2025-10-08 04:35:45,843 Done plotRegions function
+2025-10-08 04:35:45,869 Done plotRegions function
+2025-10-08 04:35:45,916 Done plotRegions function
+2025-10-08 04:35:45,950 Done plotRegions function
+2025-10-08 04:35:46,073 Done plotRegions function
+2025-10-08 04:35:46,091 Done plotRegions function
+2025-10-08 04:35:46,111 Done plotRegions function
+2025-10-08 04:35:46,128 Done plotRegions function
+2025-10-08 04:35:46,147 Done drawing acutal plots
+2025-10-08 04:35:50,346 Done drawing node structure
+2025-10-08 04:35:50,959 Done drawing plot box
+2025-10-08 04:35:50,973 Done plotRegions function
+2025-10-08 04:35:50,978 Done plotRegions function
+2025-10-08 04:35:50,997 Done plotRegions function
+2025-10-08 04:35:51,080 Done plotRegions function
+2025-10-08 04:35:51,099 Done plotRegions function
+2025-10-08 04:35:51,100 Done plotRegions function
+2025-10-08 04:35:51,104 Done plotRegions function
+2025-10-08 04:35:51,105 Done plotRegions function
+2025-10-08 04:35:51,108 Done drawing acutal plots
+2025-10-08 04:35:56,621 Done drawing node structure
+2025-10-08 04:35:57,202 Done drawing plot box
+2025-10-08 04:35:57,203 Done plotRegions function
+2025-10-08 04:35:57,205 Done plotRegions function
+2025-10-08 04:35:57,210 Done plotRegions function
+2025-10-08 04:35:57,228 Done plotRegions function
+2025-10-08 04:35:57,279 Done plotRegions function
+2025-10-08 04:35:57,280 Done plotRegions function
+2025-10-08 04:35:57,283 Done plotRegions function
+2025-10-08 04:35:57,284 Done plotRegions function
+2025-10-08 04:35:57,287 Done drawing acutal plots
+2025-10-08 04:36:02,616 Done drawing node structure
+2025-10-08 04:36:02,949 Done drawing plot box
+2025-10-08 04:36:02,949 Done plotRegions function
+2025-10-08 04:36:02,951 Done plotRegions function
+2025-10-08 04:36:02,963 Done plotRegions function
+2025-10-08 04:36:02,970 Done plotRegions function
+2025-10-08 04:36:02,989 Done plotRegions function
+2025-10-08 04:36:02,998 Done plotRegions function
+2025-10-08 04:36:03,030 Done plotRegions function
+2025-10-08 04:36:03,043 Done plotRegions function
+2025-10-08 04:36:03,055 Done drawing acutal plots
+2025-10-08 04:36:07,225 Done drawing node structure
+2025-10-08 04:36:07,722 Done drawing plot box
+2025-10-08 04:36:07,737 Done plotRegions function
+2025-10-08 04:36:07,739 Done plotRegions function
+2025-10-08 04:36:07,745 Done plotRegions function
+2025-10-08 04:36:07,755 Done plotRegions function
+2025-10-08 04:36:08,118 Done plotRegions function
+2025-10-08 04:36:08,119 Done plotRegions function
+2025-10-08 04:36:08,122 Done plotRegions function
+2025-10-08 04:36:08,123 Done plotRegions function
+2025-10-08 04:36:08,127 Done drawing acutal plots
+2025-10-08 04:36:11,593 Done drawing node structure
+2025-10-08 04:36:11,778 Done drawing plot box
+2025-10-08 04:36:11,799 Done plotRegions function
+2025-10-08 04:36:11,824 Done plotRegions function
+2025-10-08 04:36:11,849 Done plotRegions function
+2025-10-08 04:36:11,856 Done plotRegions function
+2025-10-08 04:36:11,875 Done plotRegions function
+2025-10-08 04:36:11,876 Done plotRegions function
+2025-10-08 04:36:11,885 Done plotRegions function
+2025-10-08 04:36:11,886 Done plotRegions function
+2025-10-08 04:36:11,889 Done drawing acutal plots
+2025-10-08 04:36:15,203 Done drawing node structure
+2025-10-08 04:36:15,684 Done drawing plot box
+2025-10-08 04:36:15,726 Done plotRegions function
+2025-10-08 04:36:15,738 Done plotRegions function
+2025-10-08 04:36:15,756 Done plotRegions function
+2025-10-08 04:36:15,773 Done plotRegions function
+2025-10-08 04:36:15,806 Done plotRegions function
+2025-10-08 04:36:15,831 Done plotRegions function
+2025-10-08 04:36:15,852 Done plotRegions function
+2025-10-08 04:36:15,873 Done plotRegions function
+2025-10-08 04:36:15,895 Done drawing acutal plots
+2025-10-08 04:36:18,893 Done drawing node structure
+2025-10-08 04:36:19,225 Done drawing plot box
+2025-10-08 04:36:19,226 Done plotRegions function
+2025-10-08 04:36:19,227 Done plotRegions function
+2025-10-08 04:36:19,231 Done plotRegions function
+2025-10-08 04:36:19,237 Done plotRegions function
+2025-10-08 04:36:19,294 Done plotRegions function
+2025-10-08 04:36:19,300 Done plotRegions function
+2025-10-08 04:36:19,304 Done plotRegions function
+2025-10-08 04:36:19,310 Done plotRegions function
+2025-10-08 04:36:19,321 Done drawing acutal plots
+2025-10-08 04:36:21,540 Done drawing node structure
+2025-10-08 04:36:21,715 Done drawing plot box
+2025-10-08 04:36:21,731 Done plotRegions function
+2025-10-08 04:36:21,747 Done plotRegions function
+2025-10-08 04:36:21,765 Done plotRegions function
+2025-10-08 04:36:21,789 Done plotRegions function
+2025-10-08 04:36:21,817 Done plotRegions function
+2025-10-08 04:36:21,829 Done plotRegions function
+2025-10-08 04:36:21,844 Done plotRegions function
+2025-10-08 04:36:21,858 Done plotRegions function
+2025-10-08 04:36:21,876 Done drawing acutal plots
+2025-10-08 04:36:24,933 Done drawing node structure
+2025-10-08 04:36:25,304 Done drawing plot box
+2025-10-08 04:36:25,388 Done plotRegions function
+2025-10-08 04:36:25,405 Done plotRegions function
+2025-10-08 04:36:25,426 Done plotRegions function
+2025-10-08 04:36:25,450 Done plotRegions function
+2025-10-08 04:36:25,488 Done plotRegions function
+2025-10-08 04:36:25,509 Done plotRegions function
+2025-10-08 04:36:25,526 Done plotRegions function
+2025-10-08 04:36:25,544 Done plotRegions function
+2025-10-08 04:36:25,560 Done drawing acutal plots
+2025-10-08 04:36:29,009 Done drawing node structure
+2025-10-08 04:36:29,348 Done drawing plot box
+2025-10-08 04:36:29,352 Done plotRegions function
+2025-10-08 04:36:29,354 Done plotRegions function
+2025-10-08 04:36:29,360 Done plotRegions function
+2025-10-08 04:36:29,425 Done plotRegions function
+2025-10-08 04:36:29,488 Done plotRegions function
+2025-10-08 04:36:29,493 Done plotRegions function
+2025-10-08 04:36:29,497 Done plotRegions function
+2025-10-08 04:36:29,498 Done plotRegions function
+2025-10-08 04:36:29,502 Done drawing acutal plots
+2025-10-08 04:36:32,576 Done drawing node structure
+2025-10-08 04:36:32,886 Done drawing plot box
+2025-10-08 04:36:32,886 Done plotRegions function
+2025-10-08 04:36:32,888 Done plotRegions function
+2025-10-08 04:36:32,892 Done plotRegions function
+2025-10-08 04:36:32,898 Done plotRegions function
+2025-10-08 04:36:32,957 Done plotRegions function
+2025-10-08 04:36:32,961 Done plotRegions function
+2025-10-08 04:36:32,971 Done plotRegions function
+2025-10-08 04:36:32,973 Done plotRegions function
+2025-10-08 04:36:32,980 Done drawing acutal plots
+2025-10-08 04:36:35,823 Done drawing node structure
+2025-10-08 04:36:36,454 Done drawing plot box
+2025-10-08 04:36:36,504 Done plotRegions function
+2025-10-08 04:36:36,549 Done plotRegions function
+2025-10-08 04:36:36,572 Done plotRegions function
+2025-10-08 04:36:36,599 Done plotRegions function
+2025-10-08 04:36:36,756 Done plotRegions function
+2025-10-08 04:36:36,770 Done plotRegions function
+2025-10-08 04:36:36,784 Done plotRegions function
+2025-10-08 04:36:36,786 Done plotRegions function
+2025-10-08 04:36:36,789 Done drawing acutal plots
+2025-10-08 04:36:39,966 Done drawing node structure
+2025-10-08 04:36:40,510 Done drawing plot box
+2025-10-08 04:36:40,551 Done plotRegions function
+2025-10-08 04:36:40,553 Done plotRegions function
+2025-10-08 04:36:40,616 Done plotRegions function
+2025-10-08 04:36:40,625 Done plotRegions function
+2025-10-08 04:36:40,703 Done plotRegions function
+2025-10-08 04:36:40,712 Done plotRegions function
+2025-10-08 04:36:40,726 Done plotRegions function
+2025-10-08 04:36:40,737 Done plotRegions function
+2025-10-08 04:36:40,752 Done drawing acutal plots
+2025-10-08 04:36:43,859 Done drawing node structure
+2025-10-08 04:36:44,348 Done drawing plot box
+2025-10-08 04:36:44,459 Done plotRegions function
+2025-10-08 04:36:44,477 Done plotRegions function
+2025-10-08 04:36:44,499 Done plotRegions function
+2025-10-08 04:36:44,524 Done plotRegions function
+2025-10-08 04:36:44,565 Done plotRegions function
+2025-10-08 04:36:44,719 Done plotRegions function
+2025-10-08 04:36:44,740 Done plotRegions function
+2025-10-08 04:36:44,756 Done plotRegions function
+2025-10-08 04:36:44,772 Done drawing acutal plots
+2025-10-08 04:36:47,769 Done drawing node structure
+2025-10-08 04:36:48,369 Done drawing plot box
+2025-10-08 04:36:48,369 Done plotRegions function
+2025-10-08 04:36:48,370 Done plotRegions function
+2025-10-08 04:36:48,375 Done plotRegions function
+2025-10-08 04:36:48,381 Done plotRegions function
+2025-10-08 04:36:48,400 Done plotRegions function
+2025-10-08 04:36:48,401 Done plotRegions function
+2025-10-08 04:36:48,405 Done plotRegions function
+2025-10-08 04:36:48,406 Done plotRegions function
+2025-10-08 04:36:48,409 Done drawing acutal plots
+2025-10-08 04:36:50,841 Done drawing node structure
+2025-10-08 04:36:51,153 Done drawing plot box
+2025-10-08 04:36:51,179 Done plotRegions function
+2025-10-08 04:36:51,181 Done plotRegions function
+2025-10-08 04:36:51,185 Done plotRegions function
+2025-10-08 04:36:51,202 Done plotRegions function
+2025-10-08 04:36:51,221 Done plotRegions function
+2025-10-08 04:36:51,222 Done plotRegions function
+2025-10-08 04:36:51,237 Done plotRegions function
+2025-10-08 04:36:51,238 Done plotRegions function
+2025-10-08 04:36:51,241 Done drawing acutal plots
+2025-10-08 04:36:53,602 Done drawing node structure
+2025-10-08 04:36:53,922 Done drawing plot box
+2025-10-08 04:36:53,956 Done plotRegions function
+2025-10-08 04:36:53,961 Done plotRegions function
+2025-10-08 04:36:53,967 Done plotRegions function
+2025-10-08 04:36:53,980 Done plotRegions function
+2025-10-08 04:36:54,078 Done plotRegions function
+2025-10-08 04:36:54,084 Done plotRegions function
+2025-10-08 04:36:54,092 Done plotRegions function
+2025-10-08 04:36:54,099 Done plotRegions function
+2025-10-08 04:36:54,110 Done drawing acutal plots
+2025-10-08 04:36:57,355 Done drawing node structure
+2025-10-08 04:36:57,672 Done drawing plot box
+2025-10-08 04:36:57,677 Done plotRegions function
+2025-10-08 04:36:57,685 Done plotRegions function
+2025-10-08 04:36:57,698 Done plotRegions function
+2025-10-08 04:36:57,707 Done plotRegions function
+2025-10-08 04:36:57,899 Done plotRegions function
+2025-10-08 04:36:57,900 Done plotRegions function
+2025-10-08 04:36:57,931 Done plotRegions function
+2025-10-08 04:36:57,952 Done plotRegions function
+2025-10-08 04:36:57,967 Done drawing acutal plots
+2025-10-08 04:37:00,502 Done drawing node structure
+2025-10-08 04:37:00,861 Done drawing plot box
+2025-10-08 04:37:01,086 Done plotRegions function
+2025-10-08 04:37:01,104 Done plotRegions function
+2025-10-08 04:37:01,126 Done plotRegions function
+2025-10-08 04:37:01,150 Done plotRegions function
+2025-10-08 04:37:01,230 Done plotRegions function
+2025-10-08 04:37:01,249 Done plotRegions function
+2025-10-08 04:37:01,291 Done plotRegions function
+2025-10-08 04:37:01,310 Done plotRegions function
+2025-10-08 04:37:01,499 Done drawing acutal plots
+2025-10-08 04:37:03,861 Done drawing node structure
+2025-10-08 04:37:04,138 Done drawing plot box
+2025-10-08 04:37:04,217 Done plotRegions function
+2025-10-08 04:37:04,262 Done plotRegions function
+2025-10-08 04:37:04,295 Done plotRegions function
+2025-10-08 04:37:04,371 Done plotRegions function
+2025-10-08 04:37:04,468 Done plotRegions function
+2025-10-08 04:37:04,472 Done plotRegions function
+2025-10-08 04:37:04,491 Done plotRegions function
+2025-10-08 04:37:04,496 Done plotRegions function
+2025-10-08 04:37:04,500 Done drawing acutal plots
+2025-10-08 04:37:07,227 Done drawing node structure
+2025-10-08 04:37:07,637 Done drawing plot box
+2025-10-08 04:37:07,656 Done plotRegions function
+2025-10-08 04:37:07,778 Done plotRegions function
+2025-10-08 04:37:07,799 Done plotRegions function
+2025-10-08 04:37:07,807 Done plotRegions function
+2025-10-08 04:37:07,881 Done plotRegions function
+2025-10-08 04:37:07,882 Done plotRegions function
+2025-10-08 04:37:07,886 Done plotRegions function
+2025-10-08 04:37:07,887 Done plotRegions function
+2025-10-08 04:37:07,890 Done drawing acutal plots
+2025-10-08 04:37:10,236 Done drawing node structure
+2025-10-08 04:37:10,571 Done drawing plot box
+2025-10-08 04:37:10,580 Done plotRegions function
+2025-10-08 04:37:10,592 Done plotRegions function
+2025-10-08 04:37:10,608 Done plotRegions function
+2025-10-08 04:37:10,627 Done plotRegions function
+2025-10-08 04:37:10,661 Done plotRegions function
+2025-10-08 04:37:10,678 Done plotRegions function
+2025-10-08 04:37:10,700 Done plotRegions function
+2025-10-08 04:37:10,719 Done plotRegions function
+2025-10-08 04:37:10,741 Done drawing acutal plots
+2025-10-08 04:37:13,844 Done drawing node structure
+2025-10-08 04:37:14,104 Done drawing plot box
+2025-10-08 04:37:14,149 Done plotRegions function
+2025-10-08 04:37:14,167 Done plotRegions function
+2025-10-08 04:37:14,189 Done plotRegions function
+2025-10-08 04:37:14,215 Done plotRegions function
+2025-10-08 04:37:14,250 Done plotRegions function
+2025-10-08 04:37:14,268 Done plotRegions function
+2025-10-08 04:37:14,272 Done plotRegions function
+2025-10-08 04:37:14,273 Done plotRegions function
+2025-10-08 04:37:14,276 Done drawing acutal plots
+2025-10-08 04:37:17,739 Done drawing node structure
+2025-10-08 04:37:18,345 Done drawing plot box
+2025-10-08 04:37:18,345 Done plotRegions function
+2025-10-08 04:37:18,347 Done plotRegions function
+2025-10-08 04:37:18,351 Done plotRegions function
+2025-10-08 04:37:18,357 Done plotRegions function
+2025-10-08 04:37:18,376 Done plotRegions function
+2025-10-08 04:37:18,385 Done plotRegions function
+2025-10-08 04:37:18,394 Done plotRegions function
+2025-10-08 04:37:18,401 Done plotRegions function
+2025-10-08 04:37:18,409 Done drawing acutal plots
+2025-10-08 04:37:20,879 Done drawing node structure
+2025-10-08 04:37:21,765 Done drawing plot box
+2025-10-08 04:37:21,772 Done plotRegions function
+2025-10-08 04:37:21,774 Done plotRegions function
+2025-10-08 04:37:21,778 Done plotRegions function
+2025-10-08 04:37:21,795 Done plotRegions function
+2025-10-08 04:37:21,814 Done plotRegions function
+2025-10-08 04:37:21,815 Done plotRegions function
+2025-10-08 04:37:21,821 Done plotRegions function
+2025-10-08 04:37:21,822 Done plotRegions function
+2025-10-08 04:37:21,825 Done drawing acutal plots
+2025-10-08 04:37:23,936 Done drawing node structure
+2025-10-08 04:37:24,340 Done drawing plot box
+2025-10-08 04:37:24,358 Done plotRegions function
+2025-10-08 04:37:24,378 Done plotRegions function
+2025-10-08 04:37:24,401 Done plotRegions function
+2025-10-08 04:37:24,408 Done plotRegions function
+2025-10-08 04:37:24,923 Done plotRegions function
+2025-10-08 04:37:24,924 Done plotRegions function
+2025-10-08 04:37:24,979 Done plotRegions function
+2025-10-08 04:37:24,981 Done plotRegions function
+2025-10-08 04:37:25,050 Done drawing acutal plots
+2025-10-08 04:37:27,791 Done drawing node structure
+2025-10-08 04:37:28,736 Done drawing plot box
+2025-10-08 04:37:28,754 Done plotRegions function
+2025-10-08 04:37:28,759 Done plotRegions function
+2025-10-08 04:37:28,764 Done plotRegions function
+2025-10-08 04:37:28,812 Done plotRegions function
+2025-10-08 04:37:28,878 Done plotRegions function
+2025-10-08 04:37:28,885 Done plotRegions function
+2025-10-08 04:37:28,888 Done plotRegions function
+2025-10-08 04:37:28,890 Done plotRegions function
+2025-10-08 04:37:28,893 Done drawing acutal plots
+2025-10-08 04:37:31,483 Done drawing node structure
+2025-10-08 04:37:31,975 Done drawing plot box
+2025-10-08 04:37:31,989 Done plotRegions function
+2025-10-08 04:37:32,005 Done plotRegions function
+2025-10-08 04:37:32,026 Done plotRegions function
+2025-10-08 04:37:32,049 Done plotRegions function
+2025-10-08 04:37:32,106 Done plotRegions function
+2025-10-08 04:37:32,124 Done plotRegions function
+2025-10-08 04:37:32,147 Done plotRegions function
+2025-10-08 04:37:32,224 Done plotRegions function
+2025-10-08 04:37:32,244 Done drawing acutal plots
+2025-10-08 04:37:35,872 Done drawing node structure
+2025-10-08 04:37:36,726 Done drawing plot box
+2025-10-08 04:37:36,871 Done plotRegions function
+2025-10-08 04:37:36,887 Done plotRegions function
+2025-10-08 04:37:36,892 Done plotRegions function
+2025-10-08 04:37:36,899 Done plotRegions function
+2025-10-08 04:37:36,918 Done plotRegions function
+2025-10-08 04:37:36,931 Done plotRegions function
+2025-10-08 04:37:36,946 Done plotRegions function
+2025-10-08 04:37:36,948 Done plotRegions function
+2025-10-08 04:37:36,951 Done drawing acutal plots
+2025-10-08 04:37:39,382 Done drawing node structure
+2025-10-08 04:37:39,698 Done drawing plot box
+2025-10-08 04:37:39,756 Done plotRegions function
+2025-10-08 04:37:39,774 Done plotRegions function
+2025-10-08 04:37:39,797 Done plotRegions function
+2025-10-08 04:37:39,803 Done plotRegions function
+2025-10-08 04:37:39,823 Done plotRegions function
+2025-10-08 04:37:39,824 Done plotRegions function
+2025-10-08 04:37:39,828 Done plotRegions function
+2025-10-08 04:37:39,829 Done plotRegions function
+2025-10-08 04:37:39,832 Done drawing acutal plots
+2025-10-08 04:37:42,533 Done drawing node structure
+2025-10-08 04:37:42,866 Done drawing plot box
+2025-10-08 04:37:42,920 Done plotRegions function
+2025-10-08 04:37:42,937 Done plotRegions function
+2025-10-08 04:37:42,960 Done plotRegions function
+2025-10-08 04:37:42,985 Done plotRegions function
+2025-10-08 04:37:43,045 Done plotRegions function
+2025-10-08 04:37:43,107 Done plotRegions function
+2025-10-08 04:37:43,130 Done plotRegions function
+2025-10-08 04:37:43,148 Done plotRegions function
+2025-10-08 04:37:43,170 Done drawing acutal plots
+2025-10-08 04:37:45,876 Done drawing node structure
+2025-10-08 04:37:46,045 Done drawing plot box
+2025-10-08 04:37:46,059 Done plotRegions function
+2025-10-08 04:37:46,076 Done plotRegions function
+2025-10-08 04:37:46,100 Done plotRegions function
+2025-10-08 04:37:46,126 Done plotRegions function
+2025-10-08 04:37:46,164 Done plotRegions function
+2025-10-08 04:37:46,183 Done plotRegions function
+2025-10-08 04:37:46,206 Done plotRegions function
+2025-10-08 04:37:46,371 Done plotRegions function
+2025-10-08 04:37:46,388 Done drawing acutal plots
+2025-10-08 04:37:49,167 Done drawing node structure
+2025-10-08 04:37:49,386 Done drawing plot box
+2025-10-08 04:37:49,396 Done plotRegions function
+2025-10-08 04:37:49,398 Done plotRegions function
+2025-10-08 04:37:49,403 Done plotRegions function
+2025-10-08 04:37:49,412 Done plotRegions function
+2025-10-08 04:37:49,442 Done plotRegions function
+2025-10-08 04:37:49,444 Done plotRegions function
+2025-10-08 04:37:49,447 Done plotRegions function
+2025-10-08 04:37:49,448 Done plotRegions function
+2025-10-08 04:37:49,451 Done drawing acutal plots
+2025-10-08 04:37:52,596 Done drawing node structure
+2025-10-08 04:37:52,958 Done drawing plot box
+2025-10-08 04:37:52,959 Done plotRegions function
+2025-10-08 04:37:52,960 Done plotRegions function
+2025-10-08 04:37:53,093 Done plotRegions function
+2025-10-08 04:37:53,102 Done plotRegions function
+2025-10-08 04:37:53,123 Done plotRegions function
+2025-10-08 04:37:53,124 Done plotRegions function
+2025-10-08 04:37:53,127 Done plotRegions function
+2025-10-08 04:37:53,129 Done plotRegions function
+2025-10-08 04:37:53,133 Done drawing acutal plots
+2025-10-08 04:37:54,996 Done drawing node structure
+2025-10-08 04:37:55,319 Done drawing plot box
+2025-10-08 04:37:55,322 Done plotRegions function
+2025-10-08 04:37:55,335 Done plotRegions function
+2025-10-08 04:37:55,346 Done plotRegions function
+2025-10-08 04:37:55,367 Done plotRegions function
+2025-10-08 04:37:55,406 Done plotRegions function
+2025-10-08 04:37:55,408 Done plotRegions function
+2025-10-08 04:37:55,411 Done plotRegions function
+2025-10-08 04:37:55,412 Done plotRegions function
+2025-10-08 04:37:55,416 Done drawing acutal plots
+2025-10-08 04:37:57,600 Done drawing node structure
+2025-10-08 04:37:58,721 Done drawing plot box
+2025-10-08 04:37:58,722 Done plotRegions function
+2025-10-08 04:37:58,723 Done plotRegions function
+2025-10-08 04:37:58,727 Done plotRegions function
+2025-10-08 04:37:58,735 Done plotRegions function
+2025-10-08 04:37:58,763 Done plotRegions function
+2025-10-08 04:37:58,765 Done plotRegions function
+2025-10-08 04:37:58,775 Done plotRegions function
+2025-10-08 04:37:58,776 Done plotRegions function
+2025-10-08 04:37:58,779 Done drawing acutal plots
+2025-10-08 04:38:00,966 Done drawing node structure
+2025-10-08 04:38:01,486 Done drawing plot box
+2025-10-08 04:38:01,486 Done plotRegions function
+2025-10-08 04:38:01,488 Done plotRegions function
+2025-10-08 04:38:01,495 Done plotRegions function
+2025-10-08 04:38:01,580 Done plotRegions function
+2025-10-08 04:38:01,628 Done plotRegions function
+2025-10-08 04:38:01,629 Done plotRegions function
+2025-10-08 04:38:01,633 Done plotRegions function
+2025-10-08 04:38:01,634 Done plotRegions function
+2025-10-08 04:38:01,637 Done drawing acutal plots
+2025-10-08 04:38:04,171 Done drawing node structure
+2025-10-08 04:38:04,410 Done drawing plot box
+2025-10-08 04:38:04,411 Done plotRegions function
+2025-10-08 04:38:04,412 Done plotRegions function
+2025-10-08 04:38:04,440 Done plotRegions function
+2025-10-08 04:38:04,447 Done plotRegions function
+2025-10-08 04:38:04,845 Done plotRegions function
+2025-10-08 04:38:04,846 Done plotRegions function
+2025-10-08 04:38:04,850 Done plotRegions function
+2025-10-08 04:38:04,873 Done plotRegions function
+2025-10-08 04:38:04,881 Done drawing acutal plots
+2025-10-08 04:38:06,853 Done drawing node structure
+2025-10-08 04:38:07,406 Done drawing plot box
+2025-10-08 04:38:07,431 Done plotRegions function
+2025-10-08 04:38:07,450 Done plotRegions function
+2025-10-08 04:38:07,475 Done plotRegions function
+2025-10-08 04:38:07,541 Done plotRegions function
+2025-10-08 04:38:07,601 Done plotRegions function
+2025-10-08 04:38:07,642 Done plotRegions function
+2025-10-08 04:38:07,664 Done plotRegions function
+2025-10-08 04:38:07,682 Done plotRegions function
+2025-10-08 04:38:07,702 Done drawing acutal plots
+2025-10-08 04:38:10,630 Done drawing node structure
+2025-10-08 04:38:10,877 Done drawing plot box
+2025-10-08 04:38:10,877 Done plotRegions function
+2025-10-08 04:38:10,879 Done plotRegions function
+2025-10-08 04:38:10,883 Done plotRegions function
+2025-10-08 04:38:10,889 Done plotRegions function
+2025-10-08 04:38:10,909 Done plotRegions function
+2025-10-08 04:38:10,910 Done plotRegions function
+2025-10-08 04:38:10,915 Done plotRegions function
+2025-10-08 04:38:10,917 Done plotRegions function
+2025-10-08 04:38:10,920 Done drawing acutal plots
+2025-10-08 04:38:14,281 Done drawing node structure
+2025-10-08 04:38:14,479 Done drawing plot box
+2025-10-08 04:38:14,480 Done plotRegions function
+2025-10-08 04:38:14,481 Done plotRegions function
+2025-10-08 04:38:14,486 Done plotRegions function
+2025-10-08 04:38:14,507 Done plotRegions function
+2025-10-08 04:38:14,582 Done plotRegions function
+2025-10-08 04:38:14,584 Done plotRegions function
+2025-10-08 04:38:14,600 Done plotRegions function
+2025-10-08 04:38:14,610 Done plotRegions function
+2025-10-08 04:38:14,628 Done drawing acutal plots
+2025-10-08 04:38:16,964 Done drawing node structure
+2025-10-08 04:38:17,923 Done drawing plot box
+2025-10-08 04:38:17,923 Done plotRegions function
+2025-10-08 04:38:17,925 Done plotRegions function
+2025-10-08 04:38:17,929 Done plotRegions function
+2025-10-08 04:38:17,937 Done plotRegions function
+2025-10-08 04:38:17,957 Done plotRegions function
+2025-10-08 04:38:17,958 Done plotRegions function
+2025-10-08 04:38:17,962 Done plotRegions function
+2025-10-08 04:38:17,963 Done plotRegions function
+2025-10-08 04:38:17,966 Done drawing acutal plots
+2025-10-08 04:38:21,041 Done drawing node structure
+2025-10-08 04:38:21,408 Done drawing plot box
+2025-10-08 04:38:21,436 Done plotRegions function
+2025-10-08 04:38:21,437 Done plotRegions function
+2025-10-08 04:38:21,442 Done plotRegions function
+2025-10-08 04:38:21,448 Done plotRegions function
+2025-10-08 04:38:21,470 Done plotRegions function
+2025-10-08 04:38:21,472 Done plotRegions function
+2025-10-08 04:38:21,477 Done plotRegions function
+2025-10-08 04:38:21,478 Done plotRegions function
+2025-10-08 04:38:21,482 Done drawing acutal plots
+2025-10-08 04:38:24,727 Done drawing node structure
+2025-10-08 04:38:25,682 Done drawing plot box
+2025-10-08 04:38:25,685 Done plotRegions function
+2025-10-08 04:38:25,686 Done plotRegions function
+2025-10-08 04:38:25,690 Done plotRegions function
+2025-10-08 04:38:25,703 Done plotRegions function
+2025-10-08 04:38:25,723 Done plotRegions function
+2025-10-08 04:38:25,724 Done plotRegions function
+2025-10-08 04:38:25,727 Done plotRegions function
+2025-10-08 04:38:25,729 Done plotRegions function
+2025-10-08 04:38:25,732 Done drawing acutal plots
+2025-10-08 04:38:28,541 Done drawing node structure
+2025-10-08 04:38:29,031 Done drawing plot box
+2025-10-08 04:38:29,032 Done plotRegions function
+2025-10-08 04:38:29,051 Done plotRegions function
+2025-10-08 04:38:29,101 Done plotRegions function
+2025-10-08 04:38:29,119 Done plotRegions function
+2025-10-08 04:38:29,138 Done plotRegions function
+2025-10-08 04:38:29,143 Done plotRegions function
+2025-10-08 04:38:29,149 Done plotRegions function
+2025-10-08 04:38:29,151 Done plotRegions function
+2025-10-08 04:38:29,155 Done drawing acutal plots
+2025-10-08 04:38:31,435 Done drawing node structure
+2025-10-08 04:38:31,651 Done drawing plot box
+2025-10-08 04:38:31,664 Done plotRegions function
+2025-10-08 04:38:31,680 Done plotRegions function
+2025-10-08 04:38:31,701 Done plotRegions function
+2025-10-08 04:38:31,724 Done plotRegions function
+2025-10-08 04:38:31,761 Done plotRegions function
+2025-10-08 04:38:31,799 Done plotRegions function
+2025-10-08 04:38:31,819 Done plotRegions function
+2025-10-08 04:38:31,836 Done plotRegions function
+2025-10-08 04:38:31,857 Done drawing acutal plots
+2025-10-08 04:38:34,057 Done drawing node structure
+2025-10-08 04:38:34,477 Done drawing plot box
+2025-10-08 04:38:34,481 Done plotRegions function
+2025-10-08 04:38:34,482 Done plotRegions function
+2025-10-08 04:38:34,487 Done plotRegions function
+2025-10-08 04:38:34,494 Done plotRegions function
+2025-10-08 04:38:34,514 Done plotRegions function
+2025-10-08 04:38:34,518 Done plotRegions function
+2025-10-08 04:38:34,522 Done plotRegions function
+2025-10-08 04:38:34,523 Done plotRegions function
+2025-10-08 04:38:34,530 Done drawing acutal plots
+2025-10-08 04:38:36,591 Done drawing node structure
+2025-10-08 04:38:37,137 Done drawing plot box
+2025-10-08 04:38:37,137 Done plotRegions function
+2025-10-08 04:38:37,138 Done plotRegions function
+2025-10-08 04:38:37,143 Done plotRegions function
+2025-10-08 04:38:37,149 Done plotRegions function
+2025-10-08 04:38:37,168 Done plotRegions function
+2025-10-08 04:38:37,169 Done plotRegions function
+2025-10-08 04:38:37,173 Done plotRegions function
+2025-10-08 04:38:37,176 Done plotRegions function
+2025-10-08 04:38:37,179 Done drawing acutal plots
+2025-10-08 04:38:40,690 Done drawing node structure
+2025-10-08 04:38:41,300 Done drawing plot box
+2025-10-08 04:38:41,314 Done plotRegions function
+2025-10-08 04:38:41,328 Done plotRegions function
+2025-10-08 04:38:41,348 Done plotRegions function
+2025-10-08 04:38:41,372 Done plotRegions function
+2025-10-08 04:38:41,412 Done plotRegions function
+2025-10-08 04:38:41,460 Done plotRegions function
+2025-10-08 04:38:41,489 Done plotRegions function
+2025-10-08 04:38:41,518 Done plotRegions function
+2025-10-08 04:38:41,550 Done drawing acutal plots
+2025-10-08 04:38:44,497 Done drawing node structure
+2025-10-08 04:38:44,932 Done drawing plot box
+2025-10-08 04:38:44,933 Done plotRegions function
+2025-10-08 04:38:44,934 Done plotRegions function
+2025-10-08 04:38:44,939 Done plotRegions function
+2025-10-08 04:38:45,087 Done plotRegions function
+2025-10-08 04:38:45,347 Done plotRegions function
+2025-10-08 04:38:45,349 Done plotRegions function
+2025-10-08 04:38:45,448 Done plotRegions function
+2025-10-08 04:38:45,450 Done plotRegions function
+2025-10-08 04:38:45,480 Done drawing acutal plots
+2025-10-08 04:38:48,268 Done drawing node structure
+2025-10-08 04:38:48,645 Done drawing plot box
+2025-10-08 04:38:48,708 Done plotRegions function
+2025-10-08 04:38:48,709 Done plotRegions function
+2025-10-08 04:38:48,715 Done plotRegions function
+2025-10-08 04:38:48,722 Done plotRegions function
+2025-10-08 04:38:48,740 Done plotRegions function
+2025-10-08 04:38:48,741 Done plotRegions function
+2025-10-08 04:38:48,745 Done plotRegions function
+2025-10-08 04:38:48,746 Done plotRegions function
+2025-10-08 04:38:48,749 Done drawing acutal plots
+2025-10-08 04:38:51,632 Done drawing node structure
+2025-10-08 04:38:52,514 Done drawing plot box
+2025-10-08 04:38:52,608 Done plotRegions function
+2025-10-08 04:38:52,625 Done plotRegions function
+2025-10-08 04:38:52,632 Done plotRegions function
+2025-10-08 04:38:52,640 Done plotRegions function
+2025-10-08 04:38:52,659 Done plotRegions function
+2025-10-08 04:38:52,672 Done plotRegions function
+2025-10-08 04:38:52,678 Done plotRegions function
+2025-10-08 04:38:52,679 Done plotRegions function
+2025-10-08 04:38:52,682 Done drawing acutal plots
+2025-10-08 04:38:55,439 Done drawing node structure
+2025-10-08 04:38:56,048 Done drawing plot box
+2025-10-08 04:38:56,059 Done plotRegions function
+2025-10-08 04:38:56,061 Done plotRegions function
+2025-10-08 04:38:56,191 Done plotRegions function
+2025-10-08 04:38:56,244 Done plotRegions function
+2025-10-08 04:38:56,262 Done plotRegions function
+2025-10-08 04:38:56,264 Done plotRegions function
+2025-10-08 04:38:56,267 Done plotRegions function
+2025-10-08 04:38:56,268 Done plotRegions function
+2025-10-08 04:38:56,271 Done drawing acutal plots
+2025-10-08 04:38:59,151 Initializing motif counts
+2025-10-08 04:38:59,152 The number of motifs: 1
+2025-10-08 04:38:59,189 Initializing motif counts
+2025-10-08 04:38:59,190 The number of motifs: 1
+2025-10-08 04:38:59,269 Initializing motif counts
+2025-10-08 04:38:59,270 The number of motifs: 1
+2025-10-08 04:38:59,928 Initializing motif counts
+2025-10-08 04:38:59,929 The number of motifs: 1
+2025-10-08 04:39:00,215 Initializing motif counts
+2025-10-08 04:39:00,215 The number of motifs: 1
+2025-10-08 04:41:15,692 Max average height is: 0.066667
+2025-10-08 04:41:15,725 Max negPval is: 1.017290
+2025-10-08 04:41:15,776 Done drawing motif map. Please find sf3b1.6-GTCCA.pdf file in the output/maps folder.
+2025-10-08 04:41:17,379 Max average height is: 0.057143
+2025-10-08 04:41:17,380 Max negPval is: 1.407080
+2025-10-08 04:41:17,389 Max average height is: 0.057143
+2025-10-08 04:41:17,389 Max negPval is: 1.458969
+2025-10-08 04:41:17,424 Done drawing motif map. Please find sf3b1.5-ATTGA.pdf file in the output/maps folder.
+2025-10-08 04:41:17,467 Done drawing motif map. Please find sf3b1.2-TGGCAG.pdf file in the output/maps folder.
+2025-10-08 04:41:21,733 Max average height is: 0.025000
+2025-10-08 04:41:21,734 Max negPval is: 1.454530
+2025-10-08 04:41:21,817 Done drawing motif map. Please find sf3b1.4-GGACGA.pdf file in the output/maps folder.
+2025-10-08 04:41:22,976 Max average height is: 0.050000
+2025-10-08 04:41:22,976 Max negPval is: 2.407908
+2025-10-08 04:41:23,075 Done drawing motif map. Please find sf3b1.3-TTCTCT.pdf file in the output/maps folder.
+2025-10-08 04:41:24,102 Done drawing node structure
+2025-10-08 04:41:24,925 Done drawing plot box
+2025-10-08 04:41:24,926 Done plotRegions function
+2025-10-08 04:41:24,927 Done plotRegions function
+2025-10-08 04:41:24,933 Done plotRegions function
+2025-10-08 04:41:24,968 Done plotRegions function
+2025-10-08 04:41:25,147 Done plotRegions function
+2025-10-08 04:41:25,148 Done plotRegions function
+2025-10-08 04:41:25,180 Done plotRegions function
+2025-10-08 04:41:25,210 Done plotRegions function
+2025-10-08 04:41:25,261 Done drawing acutal plots
+2025-10-08 04:41:41,641 Done drawing node structure
+2025-10-08 04:41:42,743 Done drawing plot box
+2025-10-08 04:41:42,743 Done plotRegions function
+2025-10-08 04:41:42,745 Done plotRegions function
+2025-10-08 04:41:42,753 Done plotRegions function
+2025-10-08 04:41:42,791 Done plotRegions function
+2025-10-08 04:41:43,003 Done plotRegions function
+2025-10-08 04:41:43,005 Done plotRegions function
+2025-10-08 04:41:43,044 Done plotRegions function
+2025-10-08 04:41:43,045 Done plotRegions function
+2025-10-08 04:41:43,097 Done drawing acutal plots
+2025-10-08 04:41:55,864 Done drawing node structure
+2025-10-08 04:41:56,742 Done drawing plot box
+2025-10-08 04:41:56,742 Done plotRegions function
+2025-10-08 04:41:56,743 Done plotRegions function
+2025-10-08 04:41:56,748 Done plotRegions function
+2025-10-08 04:41:56,782 Done plotRegions function
+2025-10-08 04:41:56,990 Done plotRegions function
+2025-10-08 04:41:56,992 Done plotRegions function
+2025-10-08 04:41:57,024 Done plotRegions function
+2025-10-08 04:41:57,052 Done plotRegions function
+2025-10-08 04:41:57,059 Done drawing acutal plots
+2025-10-08 04:42:00,522 Done drawing node structure
+2025-10-08 04:42:00,685 Done drawing plot box
+2025-10-08 04:42:00,685 Done plotRegions function
+2025-10-08 04:42:00,687 Done plotRegions function
+2025-10-08 04:42:00,691 Done plotRegions function
+2025-10-08 04:42:00,698 Done plotRegions function
+2025-10-08 04:42:00,717 Done plotRegions function
+2025-10-08 04:42:00,719 Done plotRegions function
+2025-10-08 04:42:00,722 Done plotRegions function
+2025-10-08 04:42:00,723 Done plotRegions function
+2025-10-08 04:42:00,728 Done drawing acutal plots
+2025-10-08 04:42:02,239 Done drawing node structure
+2025-10-08 04:42:02,397 Done drawing plot box
+2025-10-08 04:42:02,398 Done plotRegions function
+2025-10-08 04:42:02,399 Done plotRegions function
+2025-10-08 04:42:02,403 Done plotRegions function
+2025-10-08 04:42:02,410 Done plotRegions function
+2025-10-08 04:42:02,430 Done plotRegions function
+2025-10-08 04:42:02,431 Done plotRegions function
+2025-10-08 04:42:02,436 Done plotRegions function
+2025-10-08 04:42:02,437 Done plotRegions function
+2025-10-08 04:42:02,440 Done drawing acutal plots
+2025-10-08 04:42:03,919 DONE MAKING INDIVIDUAL MAPS
+2025-10-08 04:42:03,919 ================================
+2025-10-08 04:42:03,920 ================================
+2025-10-08 04:42:03,920 SORTING BBPs by minimum P-values
+2025-10-08 04:42:03,920 processing up regulated exons..
+2025-10-08 04:42:10,500 Done processing up regulated exons..
+2025-10-08 04:42:10,500 processing dn regulated exons..
+2025-10-08 04:42:10,967 Done processing dn regulated exons..
+2025-10-08 04:42:10,967 DONE SORTING BBPs by minimum P-values
+2025-10-08 04:42:10,967 ================================
+2025-10-08 04:42:10,967 Program ended
+2025-10-08 04:42:10,967 Program ran 00:25:01

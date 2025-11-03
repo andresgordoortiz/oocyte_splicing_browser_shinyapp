@@ -1,0 +1,6 @@
+Dataset: pladb 
+Input genes (unique): 761 
+Mapped Entrez (count): 716 
+GO BP terms: 73 
+GO MF terms: 127 
+GO CC terms: 49 

@@ -1,0 +1,7 @@
+# Ignore all PDF files
+*.pdf
+**/*.pdf
+
+# Ignore all PNG files
+*.png
+**/*.png

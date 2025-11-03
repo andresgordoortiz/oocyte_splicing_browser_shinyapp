@@ -1,0 +1,6 @@
+Dataset: tub 
+Input genes (unique): 747 
+Mapped Entrez (count): 697 
+GO BP terms: 126 
+GO MF terms: 121 
+GO CC terms: 42 
