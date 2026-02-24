@@ -11,8 +11,7 @@ ui <- dashboardPage(
   dashboardHeader(
     title = "Oocyte Splicing Explorer",
     titleWidth = 300,
-    tags$li(class = "dropdown", style = "padding: 8px;",
-            shinyauthr::logoutUI(id = "logout"))
+    tags$li(class = "dropdown", style = "padding: 8px;")
   ),
 
   # ============================================================================
@@ -151,20 +150,6 @@ ui <- dashboardPage(
         .btn-primary { background-color: #706993; border-color: #706993; }
         .btn-primary:hover { background-color: #5a5577; border-color: #5a5577; }
       "))
-    ),
-
-    # Login screen
-    shinyauthr::loginUI(
-      id = "login",
-      title = "Oocyte Splicing Explorer",
-      user_title = "Username",
-      pass_title = "Password",
-      login_title = "Login",
-      error_message = "Invalid username or password",
-      additional_ui = tags$p(
-        "Please enter your credentials to access the application.",
-        style = "text-align: center; color: #666;"
-      )
     ),
 
     tabItems(

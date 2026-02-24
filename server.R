@@ -5,41 +5,11 @@
 server <- function(input, output, session) {
 
   # ============================================================================
-  # AUTHENTICATION
-  # ============================================================================
-
-  # Call login module supplying data frame, user and password cols
-  credentials <- shinyauthr::loginServer(
-    id = "login",
-    data = user_base,
-    user_col = user,
-    pwd_col = password,
-    sodium_hashed = TRUE,
-    log_out = reactive(logout_init())
-  )
-
-  # Call logout module with reactive trigger to hide/show
-  logout_init <- shinyauthr::logoutServer(
-    id = "logout",
-    active = reactive(credentials()$user_auth)
-  )
-
-  # Hide/show sidebar and content based on authentication
-  observe({
-    if(credentials()$user_auth) {
-      shinyjs::removeClass(selector = "body", class = "sidebar-collapse")
-    } else {
-      shinyjs::addClass(selector = "body", class = "sidebar-collapse")
-    }
-  })
-
-  # ============================================================================
   # REACTIVE DATA
   # ============================================================================
 
   # Get filtered datasets based on sidebar filters
   filtered_data <- reactive({
-    req(credentials()$user_auth)  # Require authentication
     req(datasets, input$fdr_threshold, input$deltapsi_threshold)
 
     # Map drug names to dataset keys
