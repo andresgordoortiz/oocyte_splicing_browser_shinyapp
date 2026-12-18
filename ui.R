@@ -671,13 +671,12 @@ ui <- dashboardPage(
                   style = "text-align: center; padding: 20px; background: #f9f9f9; border-radius: 5px;",
                   icon("database", style = "font-size: 48px; color: #A0C1B9;"),
                   h4("Raw Sequencing Data"),
-                  p(style = "color: #E67E22; font-weight: 500;", "Coming Soon"),
-                  p(style = "font-size: 12px; color: #7F8C8D;", "RNA-seq FASTQ files will be available via GEO/ENA"),
-                  tags$button(
+                  p("RNA-seq reads in FASTQ format"),
+                  tags$a(
+                    href = "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE320390",
+                    target = "_blank", rel = "noopener noreferrer",
                     class = "btn btn-primary",
-                    disabled = "disabled",
-                    style = "cursor: not-allowed; opacity: 0.6;",
-                    "Access Data (Pending)"
+                    "View GSE320390 on GEO"
                   )
                 )
               )
