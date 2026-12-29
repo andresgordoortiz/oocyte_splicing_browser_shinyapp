@@ -6,36 +6,16 @@
 library(shiny)
 library(shinydashboard)
 library(shinyWidgets)
-library(shinyauthr)
 library(shinyjs)
-library(sodium)
 library(DT)
 library(dplyr)
 library(ggplot2)
-library(ggpubr)  # For stat_compare_means
 library(plotly)
 library(readr)
 library(tidyr)
 library(ComplexHeatmap)
-library(circlize)
 library(ggrepel)
 library(scales)
-library(viridis)
-library(gridExtra)
-library(patchwork)
-
-# ============================================================================
-# AUTHENTICATION SETUP
-# ============================================================================
-
-# User credentials dataframe
-# Password: CRGOOCYTE
-user_base <- tibble::tibble(
-  user = c("admin"),
-  password = sapply(c("CRGOOCYTE"), sodium::password_store),
-  permissions = c("admin"),
-  name = c("Administrator")
-)
 
 # ============================================================================
 # THEME AND COLOR DEFINITIONS
@@ -192,6 +172,16 @@ load_go_data <- function() {
 
 message("Loading application data...")
 datasets <- load_main_datasets()
+# Share the complete cases across sessions and keep the original tables for downloads.
+analysis_data <- lapply(datasets, function(data) {
+  if (is.null(data)) return(NULL)
+  data %>%
+    na.omit() %>%
+    mutate(
+      event_type = classify_event(EVENT),
+      direction = ifelse(deltapsi > 0, "Increased", "Decreased")
+    )
+})
 go_data <- load_go_data()
 # Note: event_info not needed - all event information is in the FDR files
 

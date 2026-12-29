@@ -1,0 +1,21 @@
+[Unit]
+Description=Oocyte Splicing Explorer
+
+[Container]
+Image=localhost/oocyte:production
+Pull=never
+PublishPort=127.0.0.1:3839:3838
+NoNewPrivileges=true
+DropCapability=all
+HealthCmd=wget -q --tries=1 --timeout=45 -O /dev/null http://127.0.0.1:3838/
+HealthInterval=5m
+HealthTimeout=50s
+HealthRetries=3
+HealthOnFailure=kill
+
+[Service]
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

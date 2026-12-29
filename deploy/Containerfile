@@ -1,0 +1,25 @@
+FROM docker.io/rocker/shiny:4.6.2@sha256:0b9e68ff33d41a36fbf13fafe0cfd82fefa78b5d250016bb1940bfa23bdf6502
+
+ARG SNAPSHOT=2026-12-17
+RUN install2.r --error --ncpus 2 \
+    --repos https://p3m.dev/cran/__linux__/resolute/${SNAPSHOT} \
+    --repos https://bioconductor.org/packages/3.24/bioc \
+    shinydashboard shinyWidgets shinyjs DT dplyr ggplot2 plotly readr tidyr \
+    ComplexHeatmap ggrepel scales writexl zip
+
+# Compile the four packages affected by the R 4.6 ABI change against this runtime.
+RUN install2.r --error --ncpus 2 --repos https://p3m.dev/cran/${SNAPSHOT} \
+    rlang vctrs vroom data.table
+
+COPY deploy/shiny-server.conf /etc/shiny-server/shiny-server.conf
+WORKDIR /srv/oocyte
+COPY app.R global.R server.R ui.R *_fdr.csv ./
+COPY GO_enrichment_results/ GO_enrichment_results/
+COPY rmaps_out/ rmaps_out/
+COPY www/ www/
+
+COPY deploy/check.R deploy-check.R
+USER shiny
+RUN Rscript deploy-check.R
+ENV SHINY_LOG_STDERR=1
+CMD ["/usr/bin/shiny-server"]

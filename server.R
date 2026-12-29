@@ -10,27 +10,20 @@ server <- function(input, output, session) {
 
   # Get filtered datasets based on sidebar filters
   filtered_data <- reactive({
-    req(datasets, input$fdr_threshold, input$deltapsi_threshold)
+    req(analysis_data, input$fdr_threshold, input$deltapsi_threshold)
 
     # Map drug names to dataset keys
     drug_map <- c("Tubercidin" = "tub", "Pladienolide B" = "pladb", "Spliceostatin A" = "ssa")
 
     filtered <- list()
     for (drug in input$selected_drugs) {
-      key <- drug_map[drug]
-      if (!is.null(datasets[[key]])) {
-        # Match original code: na.omit BEFORE filtering
-        data <- datasets[[key]] %>%
-          na.omit() %>%  # Remove rows with any NA values (like original code)
-          mutate(
-            event_type = classify_event(EVENT),
-            significant = FDR <= input$fdr_threshold & abs(deltapsi) >= input$deltapsi_threshold,
-            direction = ifelse(deltapsi > 0, "Increased", "Decreased")
-          ) %>%
-          filter(event_type %in% input$event_types)
-
-        filtered[[drug]] <- data
-      }
+      data <- analysis_data[[drug_map[drug]]]
+      if (is.null(data)) next
+      keep <- data$event_type %in% input$event_types
+      if (!all(keep)) data <- data[keep, ]
+      filtered[[drug]] <- mutate(data,
+        significant = FDR <= input$fdr_threshold & abs(deltapsi) >= input$deltapsi_threshold
+      )
     }
     filtered
   })
